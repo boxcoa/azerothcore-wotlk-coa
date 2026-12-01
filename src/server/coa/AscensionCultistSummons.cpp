@@ -14,6 +14,8 @@
 #include "SpellMgr.h"
 #include "TemporarySummon.h"
 #include "Totem.h"
+#include "Vehicle.h"
+#include "WorldPacket.h"
 #include <algorithm>
 #include <cmath>
 namespace AscensionCultist
@@ -21,6 +23,14 @@ namespace AscensionCultist
 namespace
 {
 constexpr uint32 HallucinationEntry = 840025;
+constexpr uint32 SpikeBackVehicle = 8222;
+void SendPlayerVehicle(Player* player, uint32 vehicle)
+{
+    WorldPacket data(SMSG_PLAYER_VEHICLE_DATA, player->GetPackGUID().size() + 4);
+    data << player->GetPackGUID();
+    data << uint32(vehicle);
+    player->SendMessageToSet(&data, true);
+}
 enum SummonEvent : uint32 { Pulse = 1 };
 bool Tentacle(uint32 entry)
 {
@@ -160,9 +170,15 @@ struct npc_ascension_cultist_summon : public ScriptedAI
             me->SetNpcFlag(UNIT_NPC_FLAG_GOSSIP);
         if (me->GetEntry() == 500464 && me->GetUInt32Value(UNIT_CREATED_BY_SPELL) == PresenceOfNzoth)
         {
-            me->SetDisplayId(11686);
             me->SetUnitFlag(UNIT_FLAG_NOT_SELECTABLE);
-            me->SetVisible(false);
+            if (!player->GetVehicleKit() && player->CreateVehicleKit(SpikeBackVehicle, 0))
+                SendPlayerVehicle(player, SpikeBackVehicle);
+            if (Vehicle* back = player->GetVehicleKit())
+            {
+                int8 seat = back->HasEmptySeat(0) ? 0 : back->HasEmptySeat(1) ? 1 : -1;
+                if (seat >= 0)
+                    me->EnterVehicle(player, seat);
+            }
         }
         me->SetFaction(35);
         timers.ScheduleEvent(Pulse, 100ms);
@@ -411,7 +427,7 @@ struct npc_ascension_cultist_summon : public ScriptedAI
                 Wander(me);
             return;
         }
-        if (entry == 500464 && me->GetExactDist2d(player) > 2)
+        if (entry == 500464 && !me->GetVehicle() && me->GetExactDist2d(player) > 2)
             me->NearTeleportTo(player->GetPositionX(), player->GetPositionY(), player->GetPositionZ(), player->GetOrientation());
         if (entry == 501464)
         {
@@ -466,6 +482,18 @@ public:
         if (creature->GetEntry() == 501464 || creature->GetEntry() == 500464)
             if (auto* ai = dynamic_cast<npc_ascension_cultist_summon*>(creature->AI()))
                 ai->ClearThoughtseize(ai->Expired() ? int32(ai->ExpiryGrace()) : 0);
+        if (creature->GetEntry() != 500464 || creature->GetUInt32Value(UNIT_CREATED_BY_SPELL) != PresenceOfNzoth)
+            return;
+        Player* player = ObjectAccessor::FindPlayer(creature->GetOwnerGUID());
+        if (!player || !player->GetVehicleKit() || player->GetVehicleKit()->GetVehicleInfo()->m_ID != SpikeBackVehicle)
+            return;
+        for (ObjectGuid guid : State(player).summons)
+            if (Creature* other = ObjectAccessor::GetCreature(*player, guid); other && other != creature &&
+                other->IsAlive() && other->GetEntry() == 500464 &&
+                other->GetUInt32Value(UNIT_CREATED_BY_SPELL) == PresenceOfNzoth)
+                return;
+        player->RemoveVehicleKit();
+        SendPlayerVehicle(player, 0);
     }
 };
 class cultist_summon_damage : public UnitScript

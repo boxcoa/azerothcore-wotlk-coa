@@ -273,7 +273,6 @@ class aura_ascension_cultist_event : public AuraScript
                 break;
             case 803037:
             {
-                OverrideSpellVisual(player, NzothTentacleSummon, PresenceTentacleVisual);
                 if (Aura* visual = player->AddAura(NzothTentacleSummon, player))
                     visual->SetDuration(ModifiedDuration(player, NzothTentacleSummon));
                 uint32 lifetime = ModifiedDuration(player, NzothTentacleSummon);
