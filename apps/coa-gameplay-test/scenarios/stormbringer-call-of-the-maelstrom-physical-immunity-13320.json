@@ -1,0 +1,151 @@
+{
+  "schema": 1,
+  "name": "Call of the Maelstrom makes the banished elemental immune to Physical damage (#13320)",
+  "contract": [
+    "Call of the Maelstrom 654545 reads 'Banish the target hostile elemental for up to $d (8 sec vs players),",
+    "making it immune to all Physical Damage.' Its effect 1 is SPELL_AURA_DAMAGE_IMMUNITY, but the client",
+    "Spell.dbc leaves that effect's school mask (MiscValue) at 0, so SpellInfo::_LoadImmunityInfo builds an empty",
+    "damage immunity and the aura's AuraInterruptFlags 2 (TAKE_DAMAGE) let the first melee hit break the banish.",
+    "The Stormbringer contract now sets the mask to SPELL_SCHOOL_MASK_NORMAL. Control: before the banish the",
+    "caster's melee swings deal damage to the elemental (entry 5889). Discriminating: while banished, five more",
+    "swings deal no damage (no positive melee damage packet, health unchanged) and the banish is still on the",
+    "target after them. Melee hit and expertise ratings remove misses, dodges and parries from the swings."
+  ],
+  "timeout_ms": 60000,
+  "players": [
+    {
+      "id": "sb",
+      "race": 1,
+      "class": 16,
+      "level": 60,
+      "spell_hit_rating": 10000,
+      "melee_hit_rating": 10000,
+      "expertise_rating": 10000
+    }
+  ],
+  "creatures": [
+    {
+      "id": "elemental",
+      "owner": "sb",
+      "entry": 5889,
+      "health": 500000,
+      "distance": 3,
+      "stationary": true
+    }
+  ],
+  "location": {
+    "map": 0,
+    "x": -9617.06,
+    "y": -288.949,
+    "z": 57.3053,
+    "o": 0
+  },
+  "steps": [
+    {
+      "action": "wait",
+      "label": "Let spawn AI and level scaling settle",
+      "ms": 5000
+    },
+    {
+      "action": "learn",
+      "actor": "sb",
+      "spell": 654545
+    },
+    {
+      "action": "set_aura",
+      "actor": "sb",
+      "spell": 823764,
+      "stacks": 1
+    },
+    {
+      "action": "attack_until_swings",
+      "label": "CONTROL: melee the elemental before it is banished",
+      "actor": "sb",
+      "target": "elemental",
+      "swings": 3,
+      "timeout_ms": 15000
+    },
+    {
+      "action": "assert",
+      "label": "CONTROL: the caster's melee swings damage the unbanished elemental",
+      "actor": "sb",
+      "metric": "melee_damage_count",
+      "min": 1
+    },
+    {
+      "action": "cast",
+      "actor": "sb",
+      "spell": 654545,
+      "target": "elemental"
+    },
+    {
+      "action": "assert",
+      "label": "SETUP: the elemental is banished",
+      "actor": "elemental",
+      "metric": "aura",
+      "spell": 654545,
+      "caster": "sb",
+      "equals": 1,
+      "within_ms": 3500
+    },
+    {
+      "action": "snapshot",
+      "actor": "sb",
+      "metric": "melee_damage_count",
+      "save_as": "hits_before"
+    },
+    {
+      "action": "snapshot",
+      "actor": "sb",
+      "metric": "melee_attack_count",
+      "save_as": "swings_before"
+    },
+    {
+      "action": "snapshot",
+      "actor": "elemental",
+      "metric": "health",
+      "save_as": "health_before"
+    },
+    {
+      "action": "attack_until_swings",
+      "label": "Melee the banished elemental",
+      "actor": "sb",
+      "target": "elemental",
+      "swings": 5,
+      "timeout_ms": 20000
+    },
+    {
+      "action": "assert",
+      "label": "SETUP: five swings reached the banished elemental",
+      "actor": "sb",
+      "metric": "melee_attack_count",
+      "relative_to": "swings_before",
+      "min": 5
+    },
+    {
+      "action": "assert",
+      "label": "DISCRIMINATING: no swing dealt damage to the banished elemental",
+      "actor": "sb",
+      "metric": "melee_damage_count",
+      "relative_to": "hits_before",
+      "equals": 0
+    },
+    {
+      "action": "assert",
+      "label": "DISCRIMINATING: the banished elemental lost no health to the swings",
+      "actor": "elemental",
+      "metric": "health",
+      "relative_to": "health_before",
+      "equals": 0
+    },
+    {
+      "action": "assert",
+      "label": "DISCRIMINATING: the physical swings did not break the banish",
+      "actor": "elemental",
+      "metric": "aura",
+      "spell": 654545,
+      "caster": "sb",
+      "equals": 1
+    }
+  ]
+}
