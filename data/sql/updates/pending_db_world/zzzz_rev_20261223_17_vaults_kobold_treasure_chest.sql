@@ -19,5 +19,5 @@ DELETE FROM `gameobject` WHERE `guid` = 9360053;
 INSERT INTO `gameobject` (`guid`, `id`, `map`, `zoneId`, `areaId`, `spawnMask`, `phaseMask`, `position_x`, `position_y`,
   `position_z`, `orientation`, `rotation0`, `rotation1`, `rotation2`, `rotation3`, `spawntimesecs`, `animprogress`,
   `state`, `ScriptName`, `VerifiedBuild`, `Comment`) VALUES
-(9360053, 9360001, 936, 0, 0, 7, 1, -6528.54, -5883.16, 164.779, 3.18791, 0, 0, 0.999732, -0.023157,
+(9360053, 9360001, 936, 0, 0, 7, 1, -6528.54, -5883.16, 164.779, 0.04632, 0, 0, 0.023158, 0.999732,
   86400, 255, 1, '', NULL, NULL);

@@ -73,7 +73,7 @@
       "label": "normal goes to the chest",
       "actor": "normal",
       "map": 936,
-      "x": -6531.54,
+      "x": -6525.54,
       "y": -5883.16,
       "z": 165.08,
       "ignore_access": true
@@ -126,7 +126,7 @@
       "label": "lead goes to the chest",
       "actor": "lead",
       "map": 936,
-      "x": -6531.54,
+      "x": -6525.54,
       "y": -5883.16,
       "z": 165.08,
       "ignore_access": true
@@ -179,7 +179,7 @@
       "label": "ally goes to the chest",
       "actor": "ally",
       "map": 936,
-      "x": -6531.54,
+      "x": -6525.54,
       "y": -5883.16,
       "z": 165.08,
       "ignore_access": true
@@ -232,7 +232,7 @@
       "label": "mythic goes to the chest",
       "actor": "mythic",
       "map": 936,
-      "x": -6531.54,
+      "x": -6525.54,
       "y": -5883.16,
       "z": 165.08,
       "ignore_access": true
