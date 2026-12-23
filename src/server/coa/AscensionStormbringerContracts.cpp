@@ -35,8 +35,7 @@ enum StormbringerContractSpells : uint32
     SPELL_TITANIC_THUNDERBOLT = 705653,
     SPELL_TITANIC_THUNDERBOLT_RANK_2 = 707794,
     SPELL_LIGHTNING_CAGE = 560030,
-    SPELL_SHOCKING_AEGIS = 680316,
-    SPELL_CALL_OF_THE_MAELSTROM = 654545
+    SPELL_SHOCKING_AEGIS = 680316
 };
 
 constexpr uint32 THUNDERALE_DURATION_INDEX = 63;
@@ -171,9 +170,6 @@ void ApplyContracts(SpellInfo* info)
             critTaken.BasePoints >= 0)
             critTaken.BasePoints = -(critTaken.BasePoints + critTaken.DieSides) - 1;
     }
-    if (info->Id == SPELL_CALL_OF_THE_MAELSTROM &&
-        info->Effects[EFFECT_1].ApplyAuraName == SPELL_AURA_DAMAGE_IMMUNITY && !info->Effects[EFFECT_1].MiscValue)
-        info->Effects[EFFECT_1].MiscValue = SPELL_SCHOOL_MASK_NORMAL;
     if (IsShockModifierSharedWithBrine(info->Id))
         ShareShockModifiersWithBrine(info);
     if (IsCancellablePressureSpell(info->Id))
