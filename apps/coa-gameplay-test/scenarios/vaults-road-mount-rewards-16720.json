@@ -20,6 +20,7 @@
   ],
   "steps": [
     {"action": "wait", "label": "Let the fixture settle", "ms": 3000},
+    {"action": "assert", "label": "SETUP: the Welcome Warchest and Daily Login mails arrived", "actor": "hero", "metric": "mail_item_count", "equals": 2, "within_ms": 30000},
     {"action": "set_skill", "actor": "hero", "skill": 762, "value": 75, "maximum": 75},
     {"action": "teleport", "label": "Vaults: enter the dungeon", "actor": "hero", "map": 936, "x": -6525.54, "y": -5883.16, "z": 165.08, "ignore_access": true},
     {"action": "assert", "label": "SETUP: inside Vaults", "actor": "hero", "metric": "map_id", "equals": 936, "within_ms": 15000},
