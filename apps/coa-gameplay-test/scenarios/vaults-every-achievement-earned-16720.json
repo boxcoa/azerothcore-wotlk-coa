@@ -1,0 +1,3772 @@
+{
+  "schema": 1,
+  "name": "Vaults of Inquisition: every achievement earned (#16720)",
+  "contract": [
+    "Issue #16720: one Mythic character earns every Vaults of Inquisition achievement of all three difficulties,",
+    "90001 to 90010, 90021 to 90030 and 90041 to 90050, by playing: each boss is killed, each kill count is run",
+    "to the amount in Achievement_Criteria.dbc (100, 150, 69 and 5) and is not earned one kill before it, and the",
+    "hidden shoulders come from the chest. A Mythic kill counts for Heroic and Normal too. The three bosses earn",
+    "the Vaults Cleaned achievements, and everything together mails the three mounts. Merciless Echo and",
+    "Darkandle are the dungeon's own spawns, after their intros."
+  ],
+  "timeout_ms": 600000,
+  "vanity_ownership": {
+    "unlock_all": false
+  },
+  "location": {
+    "map": 0,
+    "x": -8914.0,
+    "y": -133.0,
+    "z": 80.6
+  },
+  "players": [
+    {
+      "id": "hero",
+      "race": 1,
+      "class": 1,
+      "level": 60
+    }
+  ],
+  "steps": [
+    {
+      "action": "wait",
+      "ms": 1000
+    },
+    {
+      "action": "ascension_dungeon_difficulty_packet",
+      "actor": "hero",
+      "value": 2
+    },
+    {
+      "action": "wait",
+      "ms": 300
+    },
+    {
+      "action": "teleport",
+      "actor": "hero",
+      "label": "Vaults: the entrance",
+      "map": 936,
+      "x": -6658.51,
+      "y": -5569.48,
+      "z": 175.073,
+      "ignore_access": true
+    },
+    {
+      "action": "assert",
+      "actor": "hero",
+      "label": "SETUP: inside",
+      "metric": "map_id",
+      "equals": 936,
+      "within_ms": 15000
+    },
+    {
+      "action": "set_health",
+      "actor": "hero",
+      "value": 50000000,
+      "maximum": 50000000
+    },
+    {
+      "action": "wait",
+      "ms": 1500
+    },
+    {
+      "action": "assert",
+      "actor": "hero",
+      "label": "SETUP: Mythic",
+      "metric": "map_difficulty",
+      "equals": 2,
+      "within_ms": 5000
+    },
+    {
+      "action": "summon",
+      "actor": "hero",
+      "as": "c1",
+      "entry": 162736,
+      "distance": 5,
+      "unowned": true
+    },
+    {
+      "action": "summon",
+      "actor": "hero",
+      "as": "c2",
+      "entry": 162736,
+      "distance": 5,
+      "unowned": true
+    },
+    {
+      "action": "summon",
+      "actor": "hero",
+      "as": "c3",
+      "entry": 162736,
+      "distance": 5,
+      "unowned": true
+    },
+    {
+      "action": "summon",
+      "actor": "hero",
+      "as": "c4",
+      "entry": 162736,
+      "distance": 5,
+      "unowned": true
+    },
+    {
+      "action": "summon",
+      "actor": "hero",
+      "as": "c5",
+      "entry": 162736,
+      "distance": 5,
+      "unowned": true
+    },
+    {
+      "action": "summon",
+      "actor": "hero",
+      "as": "c6",
+      "entry": 162736,
+      "distance": 5,
+      "unowned": true
+    },
+    {
+      "action": "summon",
+      "actor": "hero",
+      "as": "c7",
+      "entry": 162736,
+      "distance": 5,
+      "unowned": true
+    },
+    {
+      "action": "summon",
+      "actor": "hero",
+      "as": "c8",
+      "entry": 162736,
+      "distance": 5,
+      "unowned": true
+    },
+    {
+      "action": "summon",
+      "actor": "hero",
+      "as": "c9",
+      "entry": 162736,
+      "distance": 5,
+      "unowned": true
+    },
+    {
+      "action": "summon",
+      "actor": "hero",
+      "as": "c10",
+      "entry": 162736,
+      "distance": 5,
+      "unowned": true
+    },
+    {
+      "action": "summon",
+      "actor": "hero",
+      "as": "c11",
+      "entry": 162736,
+      "distance": 5,
+      "unowned": true
+    },
+    {
+      "action": "summon",
+      "actor": "hero",
+      "as": "c12",
+      "entry": 162736,
+      "distance": 5,
+      "unowned": true
+    },
+    {
+      "action": "summon",
+      "actor": "hero",
+      "as": "c13",
+      "entry": 162736,
+      "distance": 5,
+      "unowned": true
+    },
+    {
+      "action": "summon",
+      "actor": "hero",
+      "as": "c14",
+      "entry": 162736,
+      "distance": 5,
+      "unowned": true
+    },
+    {
+      "action": "summon",
+      "actor": "hero",
+      "as": "c15",
+      "entry": 162736,
+      "distance": 5,
+      "unowned": true
+    },
+    {
+      "action": "summon",
+      "actor": "hero",
+      "as": "c16",
+      "entry": 162736,
+      "distance": 5,
+      "unowned": true
+    },
+    {
+      "action": "summon",
+      "actor": "hero",
+      "as": "c17",
+      "entry": 162736,
+      "distance": 5,
+      "unowned": true
+    },
+    {
+      "action": "summon",
+      "actor": "hero",
+      "as": "c18",
+      "entry": 162736,
+      "distance": 5,
+      "unowned": true
+    },
+    {
+      "action": "summon",
+      "actor": "hero",
+      "as": "c19",
+      "entry": 162736,
+      "distance": 5,
+      "unowned": true
+    },
+    {
+      "action": "summon",
+      "actor": "hero",
+      "as": "c20",
+      "entry": 162736,
+      "distance": 5,
+      "unowned": true
+    },
+    {
+      "action": "summon",
+      "actor": "hero",
+      "as": "c21",
+      "entry": 162736,
+      "distance": 5,
+      "unowned": true
+    },
+    {
+      "action": "summon",
+      "actor": "hero",
+      "as": "c22",
+      "entry": 162736,
+      "distance": 5,
+      "unowned": true
+    },
+    {
+      "action": "summon",
+      "actor": "hero",
+      "as": "c23",
+      "entry": 162736,
+      "distance": 5,
+      "unowned": true
+    },
+    {
+      "action": "wait",
+      "ms": 500
+    },
+    {
+      "action": "set_health",
+      "actor": "hero",
+      "value": 50000000,
+      "maximum": 50000000
+    },
+    {
+      "action": "attack_nearby",
+      "actor": "hero",
+      "label": "Kill 23: Wrathful Torment",
+      "entry": 162736,
+      "radius": 30,
+      "kill": true,
+      "all": true
+    },
+    {
+      "action": "summon",
+      "actor": "hero",
+      "as": "c24",
+      "entry": 162736,
+      "distance": 5,
+      "unowned": true
+    },
+    {
+      "action": "summon",
+      "actor": "hero",
+      "as": "c25",
+      "entry": 162736,
+      "distance": 5,
+      "unowned": true
+    },
+    {
+      "action": "summon",
+      "actor": "hero",
+      "as": "c26",
+      "entry": 162736,
+      "distance": 5,
+      "unowned": true
+    },
+    {
+      "action": "summon",
+      "actor": "hero",
+      "as": "c27",
+      "entry": 162736,
+      "distance": 5,
+      "unowned": true
+    },
+    {
+      "action": "summon",
+      "actor": "hero",
+      "as": "c28",
+      "entry": 162736,
+      "distance": 5,
+      "unowned": true
+    },
+    {
+      "action": "summon",
+      "actor": "hero",
+      "as": "c29",
+      "entry": 162736,
+      "distance": 5,
+      "unowned": true
+    },
+    {
+      "action": "summon",
+      "actor": "hero",
+      "as": "c30",
+      "entry": 162736,
+      "distance": 5,
+      "unowned": true
+    },
+    {
+      "action": "summon",
+      "actor": "hero",
+      "as": "c31",
+      "entry": 162736,
+      "distance": 5,
+      "unowned": true
+    },
+    {
+      "action": "summon",
+      "actor": "hero",
+      "as": "c32",
+      "entry": 162736,
+      "distance": 5,
+      "unowned": true
+    },
+    {
+      "action": "summon",
+      "actor": "hero",
+      "as": "c33",
+      "entry": 162736,
+      "distance": 5,
+      "unowned": true
+    },
+    {
+      "action": "summon",
+      "actor": "hero",
+      "as": "c34",
+      "entry": 162736,
+      "distance": 5,
+      "unowned": true
+    },
+    {
+      "action": "summon",
+      "actor": "hero",
+      "as": "c35",
+      "entry": 162736,
+      "distance": 5,
+      "unowned": true
+    },
+    {
+      "action": "summon",
+      "actor": "hero",
+      "as": "c36",
+      "entry": 162736,
+      "distance": 5,
+      "unowned": true
+    },
+    {
+      "action": "summon",
+      "actor": "hero",
+      "as": "c37",
+      "entry": 162736,
+      "distance": 5,
+      "unowned": true
+    },
+    {
+      "action": "summon",
+      "actor": "hero",
+      "as": "c38",
+      "entry": 162736,
+      "distance": 5,
+      "unowned": true
+    },
+    {
+      "action": "summon",
+      "actor": "hero",
+      "as": "c39",
+      "entry": 162736,
+      "distance": 5,
+      "unowned": true
+    },
+    {
+      "action": "summon",
+      "actor": "hero",
+      "as": "c40",
+      "entry": 162736,
+      "distance": 5,
+      "unowned": true
+    },
+    {
+      "action": "summon",
+      "actor": "hero",
+      "as": "c41",
+      "entry": 162736,
+      "distance": 5,
+      "unowned": true
+    },
+    {
+      "action": "summon",
+      "actor": "hero",
+      "as": "c42",
+      "entry": 162736,
+      "distance": 5,
+      "unowned": true
+    },
+    {
+      "action": "summon",
+      "actor": "hero",
+      "as": "c43",
+      "entry": 162736,
+      "distance": 5,
+      "unowned": true
+    },
+    {
+      "action": "summon",
+      "actor": "hero",
+      "as": "c44",
+      "entry": 162736,
+      "distance": 5,
+      "unowned": true
+    },
+    {
+      "action": "summon",
+      "actor": "hero",
+      "as": "c45",
+      "entry": 162736,
+      "distance": 5,
+      "unowned": true
+    },
+    {
+      "action": "summon",
+      "actor": "hero",
+      "as": "c46",
+      "entry": 162736,
+      "distance": 5,
+      "unowned": true
+    },
+    {
+      "action": "wait",
+      "ms": 500
+    },
+    {
+      "action": "set_health",
+      "actor": "hero",
+      "value": 50000000,
+      "maximum": 50000000
+    },
+    {
+      "action": "attack_nearby",
+      "actor": "hero",
+      "label": "Kill 23: Wrathful Torment",
+      "entry": 162736,
+      "radius": 30,
+      "kill": true,
+      "all": true
+    },
+    {
+      "action": "summon",
+      "actor": "hero",
+      "as": "c47",
+      "entry": 162736,
+      "distance": 5,
+      "unowned": true
+    },
+    {
+      "action": "summon",
+      "actor": "hero",
+      "as": "c48",
+      "entry": 162736,
+      "distance": 5,
+      "unowned": true
+    },
+    {
+      "action": "summon",
+      "actor": "hero",
+      "as": "c49",
+      "entry": 162736,
+      "distance": 5,
+      "unowned": true
+    },
+    {
+      "action": "summon",
+      "actor": "hero",
+      "as": "c50",
+      "entry": 162736,
+      "distance": 5,
+      "unowned": true
+    },
+    {
+      "action": "summon",
+      "actor": "hero",
+      "as": "c51",
+      "entry": 162736,
+      "distance": 5,
+      "unowned": true
+    },
+    {
+      "action": "summon",
+      "actor": "hero",
+      "as": "c52",
+      "entry": 162736,
+      "distance": 5,
+      "unowned": true
+    },
+    {
+      "action": "summon",
+      "actor": "hero",
+      "as": "c53",
+      "entry": 162736,
+      "distance": 5,
+      "unowned": true
+    },
+    {
+      "action": "summon",
+      "actor": "hero",
+      "as": "c54",
+      "entry": 162736,
+      "distance": 5,
+      "unowned": true
+    },
+    {
+      "action": "summon",
+      "actor": "hero",
+      "as": "c55",
+      "entry": 162736,
+      "distance": 5,
+      "unowned": true
+    },
+    {
+      "action": "summon",
+      "actor": "hero",
+      "as": "c56",
+      "entry": 162736,
+      "distance": 5,
+      "unowned": true
+    },
+    {
+      "action": "summon",
+      "actor": "hero",
+      "as": "c57",
+      "entry": 162736,
+      "distance": 5,
+      "unowned": true
+    },
+    {
+      "action": "summon",
+      "actor": "hero",
+      "as": "c58",
+      "entry": 162736,
+      "distance": 5,
+      "unowned": true
+    },
+    {
+      "action": "summon",
+      "actor": "hero",
+      "as": "c59",
+      "entry": 162736,
+      "distance": 5,
+      "unowned": true
+    },
+    {
+      "action": "summon",
+      "actor": "hero",
+      "as": "c60",
+      "entry": 162736,
+      "distance": 5,
+      "unowned": true
+    },
+    {
+      "action": "summon",
+      "actor": "hero",
+      "as": "c61",
+      "entry": 162736,
+      "distance": 5,
+      "unowned": true
+    },
+    {
+      "action": "summon",
+      "actor": "hero",
+      "as": "c62",
+      "entry": 162736,
+      "distance": 5,
+      "unowned": true
+    },
+    {
+      "action": "summon",
+      "actor": "hero",
+      "as": "c63",
+      "entry": 162736,
+      "distance": 5,
+      "unowned": true
+    },
+    {
+      "action": "summon",
+      "actor": "hero",
+      "as": "c64",
+      "entry": 162736,
+      "distance": 5,
+      "unowned": true
+    },
+    {
+      "action": "summon",
+      "actor": "hero",
+      "as": "c65",
+      "entry": 162736,
+      "distance": 5,
+      "unowned": true
+    },
+    {
+      "action": "summon",
+      "actor": "hero",
+      "as": "c66",
+      "entry": 162736,
+      "distance": 5,
+      "unowned": true
+    },
+    {
+      "action": "summon",
+      "actor": "hero",
+      "as": "c67",
+      "entry": 162736,
+      "distance": 5,
+      "unowned": true
+    },
+    {
+      "action": "summon",
+      "actor": "hero",
+      "as": "c68",
+      "entry": 162736,
+      "distance": 5,
+      "unowned": true
+    },
+    {
+      "action": "summon",
+      "actor": "hero",
+      "as": "c69",
+      "entry": 162736,
+      "distance": 5,
+      "unowned": true
+    },
+    {
+      "action": "wait",
+      "ms": 500
+    },
+    {
+      "action": "set_health",
+      "actor": "hero",
+      "value": 50000000,
+      "maximum": 50000000
+    },
+    {
+      "action": "attack_nearby",
+      "actor": "hero",
+      "label": "Kill 23: Wrathful Torment",
+      "entry": 162736,
+      "radius": 30,
+      "kill": true,
+      "all": true
+    },
+    {
+      "action": "summon",
+      "actor": "hero",
+      "as": "c70",
+      "entry": 162736,
+      "distance": 5,
+      "unowned": true
+    },
+    {
+      "action": "summon",
+      "actor": "hero",
+      "as": "c71",
+      "entry": 162736,
+      "distance": 5,
+      "unowned": true
+    },
+    {
+      "action": "summon",
+      "actor": "hero",
+      "as": "c72",
+      "entry": 162736,
+      "distance": 5,
+      "unowned": true
+    },
+    {
+      "action": "summon",
+      "actor": "hero",
+      "as": "c73",
+      "entry": 162736,
+      "distance": 5,
+      "unowned": true
+    },
+    {
+      "action": "summon",
+      "actor": "hero",
+      "as": "c74",
+      "entry": 162736,
+      "distance": 5,
+      "unowned": true
+    },
+    {
+      "action": "summon",
+      "actor": "hero",
+      "as": "c75",
+      "entry": 162736,
+      "distance": 5,
+      "unowned": true
+    },
+    {
+      "action": "summon",
+      "actor": "hero",
+      "as": "c76",
+      "entry": 162736,
+      "distance": 5,
+      "unowned": true
+    },
+    {
+      "action": "summon",
+      "actor": "hero",
+      "as": "c77",
+      "entry": 162736,
+      "distance": 5,
+      "unowned": true
+    },
+    {
+      "action": "summon",
+      "actor": "hero",
+      "as": "c78",
+      "entry": 162736,
+      "distance": 5,
+      "unowned": true
+    },
+    {
+      "action": "summon",
+      "actor": "hero",
+      "as": "c79",
+      "entry": 162736,
+      "distance": 5,
+      "unowned": true
+    },
+    {
+      "action": "summon",
+      "actor": "hero",
+      "as": "c80",
+      "entry": 162736,
+      "distance": 5,
+      "unowned": true
+    },
+    {
+      "action": "summon",
+      "actor": "hero",
+      "as": "c81",
+      "entry": 162736,
+      "distance": 5,
+      "unowned": true
+    },
+    {
+      "action": "summon",
+      "actor": "hero",
+      "as": "c82",
+      "entry": 162736,
+      "distance": 5,
+      "unowned": true
+    },
+    {
+      "action": "summon",
+      "actor": "hero",
+      "as": "c83",
+      "entry": 162736,
+      "distance": 5,
+      "unowned": true
+    },
+    {
+      "action": "summon",
+      "actor": "hero",
+      "as": "c84",
+      "entry": 162736,
+      "distance": 5,
+      "unowned": true
+    },
+    {
+      "action": "summon",
+      "actor": "hero",
+      "as": "c85",
+      "entry": 162736,
+      "distance": 5,
+      "unowned": true
+    },
+    {
+      "action": "summon",
+      "actor": "hero",
+      "as": "c86",
+      "entry": 162736,
+      "distance": 5,
+      "unowned": true
+    },
+    {
+      "action": "summon",
+      "actor": "hero",
+      "as": "c87",
+      "entry": 162736,
+      "distance": 5,
+      "unowned": true
+    },
+    {
+      "action": "summon",
+      "actor": "hero",
+      "as": "c88",
+      "entry": 162736,
+      "distance": 5,
+      "unowned": true
+    },
+    {
+      "action": "summon",
+      "actor": "hero",
+      "as": "c89",
+      "entry": 162736,
+      "distance": 5,
+      "unowned": true
+    },
+    {
+      "action": "summon",
+      "actor": "hero",
+      "as": "c90",
+      "entry": 162736,
+      "distance": 5,
+      "unowned": true
+    },
+    {
+      "action": "summon",
+      "actor": "hero",
+      "as": "c91",
+      "entry": 162736,
+      "distance": 5,
+      "unowned": true
+    },
+    {
+      "action": "summon",
+      "actor": "hero",
+      "as": "c92",
+      "entry": 162736,
+      "distance": 5,
+      "unowned": true
+    },
+    {
+      "action": "wait",
+      "ms": 500
+    },
+    {
+      "action": "set_health",
+      "actor": "hero",
+      "value": 50000000,
+      "maximum": 50000000
+    },
+    {
+      "action": "attack_nearby",
+      "actor": "hero",
+      "label": "Kill 23: Wrathful Torment",
+      "entry": 162736,
+      "radius": 30,
+      "kill": true,
+      "all": true
+    },
+    {
+      "action": "summon",
+      "actor": "hero",
+      "as": "c93",
+      "entry": 162736,
+      "distance": 5,
+      "unowned": true
+    },
+    {
+      "action": "summon",
+      "actor": "hero",
+      "as": "c94",
+      "entry": 162736,
+      "distance": 5,
+      "unowned": true
+    },
+    {
+      "action": "summon",
+      "actor": "hero",
+      "as": "c95",
+      "entry": 162736,
+      "distance": 5,
+      "unowned": true
+    },
+    {
+      "action": "summon",
+      "actor": "hero",
+      "as": "c96",
+      "entry": 162736,
+      "distance": 5,
+      "unowned": true
+    },
+    {
+      "action": "summon",
+      "actor": "hero",
+      "as": "c97",
+      "entry": 162736,
+      "distance": 5,
+      "unowned": true
+    },
+    {
+      "action": "summon",
+      "actor": "hero",
+      "as": "c98",
+      "entry": 162736,
+      "distance": 5,
+      "unowned": true
+    },
+    {
+      "action": "summon",
+      "actor": "hero",
+      "as": "c99",
+      "entry": 162736,
+      "distance": 5,
+      "unowned": true
+    },
+    {
+      "action": "wait",
+      "ms": 500
+    },
+    {
+      "action": "set_health",
+      "actor": "hero",
+      "value": 50000000,
+      "maximum": 50000000
+    },
+    {
+      "action": "attack_nearby",
+      "actor": "hero",
+      "label": "Kill 7: Wrathful Torment",
+      "entry": 162736,
+      "radius": 30,
+      "kill": true,
+      "all": true
+    },
+    {
+      "action": "assert",
+      "actor": "hero",
+      "label": "Who Ya Gonna Call? counts 99 of 100",
+      "metric": "achievement_criteria_progress",
+      "equals": 99,
+      "within_ms": 5000,
+      "criteria": 90004
+    },
+    {
+      "action": "assert",
+      "actor": "hero",
+      "label": "Heroic: Who Ya Gonna Call? counts 99 of 100",
+      "metric": "achievement_criteria_progress",
+      "equals": 99,
+      "within_ms": 5000,
+      "criteria": 90042
+    },
+    {
+      "action": "assert",
+      "actor": "hero",
+      "label": "Mythic: Who Ya Gonna Call? counts 99 of 100",
+      "metric": "achievement_criteria_progress",
+      "equals": 99,
+      "within_ms": 5000,
+      "criteria": 90080
+    },
+    {
+      "action": "assert",
+      "actor": "hero",
+      "label": "Who Ya Gonna Call? is not earned yet",
+      "metric": "has_achievement",
+      "equals": 0,
+      "within_ms": 5000,
+      "achievement": 90004
+    },
+    {
+      "action": "assert",
+      "actor": "hero",
+      "label": "Heroic: Who Ya Gonna Call? is not earned yet",
+      "metric": "has_achievement",
+      "equals": 0,
+      "within_ms": 5000,
+      "achievement": 90024
+    },
+    {
+      "action": "assert",
+      "actor": "hero",
+      "label": "Mythic: Who Ya Gonna Call? is not earned yet",
+      "metric": "has_achievement",
+      "equals": 0,
+      "within_ms": 5000,
+      "achievement": 90044
+    },
+    {
+      "action": "summon",
+      "actor": "hero",
+      "as": "c100",
+      "entry": 162736,
+      "distance": 5,
+      "unowned": true
+    },
+    {
+      "action": "wait",
+      "ms": 500
+    },
+    {
+      "action": "attack_nearby",
+      "actor": "hero",
+      "label": "Kill the last Wrathful Torment",
+      "entry": 162736,
+      "radius": 30,
+      "kill": true
+    },
+    {
+      "action": "assert",
+      "actor": "hero",
+      "label": "Who Ya Gonna Call? is earned",
+      "metric": "has_achievement",
+      "equals": 1,
+      "within_ms": 5000,
+      "achievement": 90004
+    },
+    {
+      "action": "assert",
+      "actor": "hero",
+      "label": "Heroic: Who Ya Gonna Call? is earned",
+      "metric": "has_achievement",
+      "equals": 1,
+      "within_ms": 5000,
+      "achievement": 90024
+    },
+    {
+      "action": "assert",
+      "actor": "hero",
+      "label": "Mythic: Who Ya Gonna Call? is earned",
+      "metric": "has_achievement",
+      "equals": 1,
+      "within_ms": 5000,
+      "achievement": 90044
+    },
+    {
+      "action": "summon",
+      "actor": "hero",
+      "as": "c101",
+      "entry": 162762,
+      "distance": 5,
+      "unowned": true
+    },
+    {
+      "action": "summon",
+      "actor": "hero",
+      "as": "c102",
+      "entry": 162762,
+      "distance": 5,
+      "unowned": true
+    },
+    {
+      "action": "summon",
+      "actor": "hero",
+      "as": "c103",
+      "entry": 162762,
+      "distance": 5,
+      "unowned": true
+    },
+    {
+      "action": "summon",
+      "actor": "hero",
+      "as": "c104",
+      "entry": 162762,
+      "distance": 5,
+      "unowned": true
+    },
+    {
+      "action": "summon",
+      "actor": "hero",
+      "as": "c105",
+      "entry": 162762,
+      "distance": 5,
+      "unowned": true
+    },
+    {
+      "action": "summon",
+      "actor": "hero",
+      "as": "c106",
+      "entry": 162762,
+      "distance": 5,
+      "unowned": true
+    },
+    {
+      "action": "summon",
+      "actor": "hero",
+      "as": "c107",
+      "entry": 162762,
+      "distance": 5,
+      "unowned": true
+    },
+    {
+      "action": "summon",
+      "actor": "hero",
+      "as": "c108",
+      "entry": 162762,
+      "distance": 5,
+      "unowned": true
+    },
+    {
+      "action": "summon",
+      "actor": "hero",
+      "as": "c109",
+      "entry": 162762,
+      "distance": 5,
+      "unowned": true
+    },
+    {
+      "action": "summon",
+      "actor": "hero",
+      "as": "c110",
+      "entry": 162762,
+      "distance": 5,
+      "unowned": true
+    },
+    {
+      "action": "summon",
+      "actor": "hero",
+      "as": "c111",
+      "entry": 162762,
+      "distance": 5,
+      "unowned": true
+    },
+    {
+      "action": "summon",
+      "actor": "hero",
+      "as": "c112",
+      "entry": 162762,
+      "distance": 5,
+      "unowned": true
+    },
+    {
+      "action": "summon",
+      "actor": "hero",
+      "as": "c113",
+      "entry": 162762,
+      "distance": 5,
+      "unowned": true
+    },
+    {
+      "action": "summon",
+      "actor": "hero",
+      "as": "c114",
+      "entry": 162762,
+      "distance": 5,
+      "unowned": true
+    },
+    {
+      "action": "summon",
+      "actor": "hero",
+      "as": "c115",
+      "entry": 162762,
+      "distance": 5,
+      "unowned": true
+    },
+    {
+      "action": "summon",
+      "actor": "hero",
+      "as": "c116",
+      "entry": 162762,
+      "distance": 5,
+      "unowned": true
+    },
+    {
+      "action": "summon",
+      "actor": "hero",
+      "as": "c117",
+      "entry": 162762,
+      "distance": 5,
+      "unowned": true
+    },
+    {
+      "action": "summon",
+      "actor": "hero",
+      "as": "c118",
+      "entry": 162762,
+      "distance": 5,
+      "unowned": true
+    },
+    {
+      "action": "summon",
+      "actor": "hero",
+      "as": "c119",
+      "entry": 162762,
+      "distance": 5,
+      "unowned": true
+    },
+    {
+      "action": "summon",
+      "actor": "hero",
+      "as": "c120",
+      "entry": 162762,
+      "distance": 5,
+      "unowned": true
+    },
+    {
+      "action": "summon",
+      "actor": "hero",
+      "as": "c121",
+      "entry": 162762,
+      "distance": 5,
+      "unowned": true
+    },
+    {
+      "action": "summon",
+      "actor": "hero",
+      "as": "c122",
+      "entry": 162762,
+      "distance": 5,
+      "unowned": true
+    },
+    {
+      "action": "summon",
+      "actor": "hero",
+      "as": "c123",
+      "entry": 162762,
+      "distance": 5,
+      "unowned": true
+    },
+    {
+      "action": "wait",
+      "ms": 500
+    },
+    {
+      "action": "set_health",
+      "actor": "hero",
+      "value": 50000000,
+      "maximum": 50000000
+    },
+    {
+      "action": "attack_nearby",
+      "actor": "hero",
+      "label": "Kill 23: Darkandle Kobold",
+      "entry": 162762,
+      "radius": 30,
+      "kill": true,
+      "all": true
+    },
+    {
+      "action": "summon",
+      "actor": "hero",
+      "as": "c124",
+      "entry": 162762,
+      "distance": 5,
+      "unowned": true
+    },
+    {
+      "action": "summon",
+      "actor": "hero",
+      "as": "c125",
+      "entry": 162762,
+      "distance": 5,
+      "unowned": true
+    },
+    {
+      "action": "summon",
+      "actor": "hero",
+      "as": "c126",
+      "entry": 162762,
+      "distance": 5,
+      "unowned": true
+    },
+    {
+      "action": "summon",
+      "actor": "hero",
+      "as": "c127",
+      "entry": 162762,
+      "distance": 5,
+      "unowned": true
+    },
+    {
+      "action": "summon",
+      "actor": "hero",
+      "as": "c128",
+      "entry": 162762,
+      "distance": 5,
+      "unowned": true
+    },
+    {
+      "action": "summon",
+      "actor": "hero",
+      "as": "c129",
+      "entry": 162762,
+      "distance": 5,
+      "unowned": true
+    },
+    {
+      "action": "summon",
+      "actor": "hero",
+      "as": "c130",
+      "entry": 162762,
+      "distance": 5,
+      "unowned": true
+    },
+    {
+      "action": "summon",
+      "actor": "hero",
+      "as": "c131",
+      "entry": 162762,
+      "distance": 5,
+      "unowned": true
+    },
+    {
+      "action": "summon",
+      "actor": "hero",
+      "as": "c132",
+      "entry": 162762,
+      "distance": 5,
+      "unowned": true
+    },
+    {
+      "action": "summon",
+      "actor": "hero",
+      "as": "c133",
+      "entry": 162762,
+      "distance": 5,
+      "unowned": true
+    },
+    {
+      "action": "summon",
+      "actor": "hero",
+      "as": "c134",
+      "entry": 162762,
+      "distance": 5,
+      "unowned": true
+    },
+    {
+      "action": "summon",
+      "actor": "hero",
+      "as": "c135",
+      "entry": 162762,
+      "distance": 5,
+      "unowned": true
+    },
+    {
+      "action": "summon",
+      "actor": "hero",
+      "as": "c136",
+      "entry": 162762,
+      "distance": 5,
+      "unowned": true
+    },
+    {
+      "action": "summon",
+      "actor": "hero",
+      "as": "c137",
+      "entry": 162762,
+      "distance": 5,
+      "unowned": true
+    },
+    {
+      "action": "summon",
+      "actor": "hero",
+      "as": "c138",
+      "entry": 162762,
+      "distance": 5,
+      "unowned": true
+    },
+    {
+      "action": "summon",
+      "actor": "hero",
+      "as": "c139",
+      "entry": 162762,
+      "distance": 5,
+      "unowned": true
+    },
+    {
+      "action": "summon",
+      "actor": "hero",
+      "as": "c140",
+      "entry": 162762,
+      "distance": 5,
+      "unowned": true
+    },
+    {
+      "action": "summon",
+      "actor": "hero",
+      "as": "c141",
+      "entry": 162762,
+      "distance": 5,
+      "unowned": true
+    },
+    {
+      "action": "summon",
+      "actor": "hero",
+      "as": "c142",
+      "entry": 162762,
+      "distance": 5,
+      "unowned": true
+    },
+    {
+      "action": "summon",
+      "actor": "hero",
+      "as": "c143",
+      "entry": 162762,
+      "distance": 5,
+      "unowned": true
+    },
+    {
+      "action": "summon",
+      "actor": "hero",
+      "as": "c144",
+      "entry": 162762,
+      "distance": 5,
+      "unowned": true
+    },
+    {
+      "action": "summon",
+      "actor": "hero",
+      "as": "c145",
+      "entry": 162762,
+      "distance": 5,
+      "unowned": true
+    },
+    {
+      "action": "summon",
+      "actor": "hero",
+      "as": "c146",
+      "entry": 162762,
+      "distance": 5,
+      "unowned": true
+    },
+    {
+      "action": "wait",
+      "ms": 500
+    },
+    {
+      "action": "set_health",
+      "actor": "hero",
+      "value": 50000000,
+      "maximum": 50000000
+    },
+    {
+      "action": "attack_nearby",
+      "actor": "hero",
+      "label": "Kill 23: Darkandle Kobold",
+      "entry": 162762,
+      "radius": 30,
+      "kill": true,
+      "all": true
+    },
+    {
+      "action": "summon",
+      "actor": "hero",
+      "as": "c147",
+      "entry": 162762,
+      "distance": 5,
+      "unowned": true
+    },
+    {
+      "action": "summon",
+      "actor": "hero",
+      "as": "c148",
+      "entry": 162762,
+      "distance": 5,
+      "unowned": true
+    },
+    {
+      "action": "summon",
+      "actor": "hero",
+      "as": "c149",
+      "entry": 162762,
+      "distance": 5,
+      "unowned": true
+    },
+    {
+      "action": "summon",
+      "actor": "hero",
+      "as": "c150",
+      "entry": 162762,
+      "distance": 5,
+      "unowned": true
+    },
+    {
+      "action": "summon",
+      "actor": "hero",
+      "as": "c151",
+      "entry": 162762,
+      "distance": 5,
+      "unowned": true
+    },
+    {
+      "action": "summon",
+      "actor": "hero",
+      "as": "c152",
+      "entry": 162762,
+      "distance": 5,
+      "unowned": true
+    },
+    {
+      "action": "summon",
+      "actor": "hero",
+      "as": "c153",
+      "entry": 162762,
+      "distance": 5,
+      "unowned": true
+    },
+    {
+      "action": "summon",
+      "actor": "hero",
+      "as": "c154",
+      "entry": 162762,
+      "distance": 5,
+      "unowned": true
+    },
+    {
+      "action": "summon",
+      "actor": "hero",
+      "as": "c155",
+      "entry": 162762,
+      "distance": 5,
+      "unowned": true
+    },
+    {
+      "action": "summon",
+      "actor": "hero",
+      "as": "c156",
+      "entry": 162762,
+      "distance": 5,
+      "unowned": true
+    },
+    {
+      "action": "summon",
+      "actor": "hero",
+      "as": "c157",
+      "entry": 162762,
+      "distance": 5,
+      "unowned": true
+    },
+    {
+      "action": "summon",
+      "actor": "hero",
+      "as": "c158",
+      "entry": 162762,
+      "distance": 5,
+      "unowned": true
+    },
+    {
+      "action": "summon",
+      "actor": "hero",
+      "as": "c159",
+      "entry": 162762,
+      "distance": 5,
+      "unowned": true
+    },
+    {
+      "action": "summon",
+      "actor": "hero",
+      "as": "c160",
+      "entry": 162762,
+      "distance": 5,
+      "unowned": true
+    },
+    {
+      "action": "summon",
+      "actor": "hero",
+      "as": "c161",
+      "entry": 162762,
+      "distance": 5,
+      "unowned": true
+    },
+    {
+      "action": "summon",
+      "actor": "hero",
+      "as": "c162",
+      "entry": 162762,
+      "distance": 5,
+      "unowned": true
+    },
+    {
+      "action": "summon",
+      "actor": "hero",
+      "as": "c163",
+      "entry": 162762,
+      "distance": 5,
+      "unowned": true
+    },
+    {
+      "action": "summon",
+      "actor": "hero",
+      "as": "c164",
+      "entry": 162762,
+      "distance": 5,
+      "unowned": true
+    },
+    {
+      "action": "summon",
+      "actor": "hero",
+      "as": "c165",
+      "entry": 162762,
+      "distance": 5,
+      "unowned": true
+    },
+    {
+      "action": "summon",
+      "actor": "hero",
+      "as": "c166",
+      "entry": 162762,
+      "distance": 5,
+      "unowned": true
+    },
+    {
+      "action": "summon",
+      "actor": "hero",
+      "as": "c167",
+      "entry": 162762,
+      "distance": 5,
+      "unowned": true
+    },
+    {
+      "action": "summon",
+      "actor": "hero",
+      "as": "c168",
+      "entry": 162762,
+      "distance": 5,
+      "unowned": true
+    },
+    {
+      "action": "summon",
+      "actor": "hero",
+      "as": "c169",
+      "entry": 162762,
+      "distance": 5,
+      "unowned": true
+    },
+    {
+      "action": "wait",
+      "ms": 500
+    },
+    {
+      "action": "set_health",
+      "actor": "hero",
+      "value": 50000000,
+      "maximum": 50000000
+    },
+    {
+      "action": "attack_nearby",
+      "actor": "hero",
+      "label": "Kill 23: Darkandle Kobold",
+      "entry": 162762,
+      "radius": 30,
+      "kill": true,
+      "all": true
+    },
+    {
+      "action": "summon",
+      "actor": "hero",
+      "as": "c170",
+      "entry": 162762,
+      "distance": 5,
+      "unowned": true
+    },
+    {
+      "action": "summon",
+      "actor": "hero",
+      "as": "c171",
+      "entry": 162762,
+      "distance": 5,
+      "unowned": true
+    },
+    {
+      "action": "summon",
+      "actor": "hero",
+      "as": "c172",
+      "entry": 162762,
+      "distance": 5,
+      "unowned": true
+    },
+    {
+      "action": "summon",
+      "actor": "hero",
+      "as": "c173",
+      "entry": 162762,
+      "distance": 5,
+      "unowned": true
+    },
+    {
+      "action": "summon",
+      "actor": "hero",
+      "as": "c174",
+      "entry": 162762,
+      "distance": 5,
+      "unowned": true
+    },
+    {
+      "action": "summon",
+      "actor": "hero",
+      "as": "c175",
+      "entry": 162762,
+      "distance": 5,
+      "unowned": true
+    },
+    {
+      "action": "summon",
+      "actor": "hero",
+      "as": "c176",
+      "entry": 162762,
+      "distance": 5,
+      "unowned": true
+    },
+    {
+      "action": "summon",
+      "actor": "hero",
+      "as": "c177",
+      "entry": 162762,
+      "distance": 5,
+      "unowned": true
+    },
+    {
+      "action": "summon",
+      "actor": "hero",
+      "as": "c178",
+      "entry": 162762,
+      "distance": 5,
+      "unowned": true
+    },
+    {
+      "action": "summon",
+      "actor": "hero",
+      "as": "c179",
+      "entry": 162762,
+      "distance": 5,
+      "unowned": true
+    },
+    {
+      "action": "summon",
+      "actor": "hero",
+      "as": "c180",
+      "entry": 162762,
+      "distance": 5,
+      "unowned": true
+    },
+    {
+      "action": "summon",
+      "actor": "hero",
+      "as": "c181",
+      "entry": 162762,
+      "distance": 5,
+      "unowned": true
+    },
+    {
+      "action": "summon",
+      "actor": "hero",
+      "as": "c182",
+      "entry": 162762,
+      "distance": 5,
+      "unowned": true
+    },
+    {
+      "action": "summon",
+      "actor": "hero",
+      "as": "c183",
+      "entry": 162762,
+      "distance": 5,
+      "unowned": true
+    },
+    {
+      "action": "summon",
+      "actor": "hero",
+      "as": "c184",
+      "entry": 162762,
+      "distance": 5,
+      "unowned": true
+    },
+    {
+      "action": "summon",
+      "actor": "hero",
+      "as": "c185",
+      "entry": 162762,
+      "distance": 5,
+      "unowned": true
+    },
+    {
+      "action": "summon",
+      "actor": "hero",
+      "as": "c186",
+      "entry": 162762,
+      "distance": 5,
+      "unowned": true
+    },
+    {
+      "action": "summon",
+      "actor": "hero",
+      "as": "c187",
+      "entry": 162762,
+      "distance": 5,
+      "unowned": true
+    },
+    {
+      "action": "summon",
+      "actor": "hero",
+      "as": "c188",
+      "entry": 162762,
+      "distance": 5,
+      "unowned": true
+    },
+    {
+      "action": "summon",
+      "actor": "hero",
+      "as": "c189",
+      "entry": 162762,
+      "distance": 5,
+      "unowned": true
+    },
+    {
+      "action": "summon",
+      "actor": "hero",
+      "as": "c190",
+      "entry": 162762,
+      "distance": 5,
+      "unowned": true
+    },
+    {
+      "action": "summon",
+      "actor": "hero",
+      "as": "c191",
+      "entry": 162762,
+      "distance": 5,
+      "unowned": true
+    },
+    {
+      "action": "summon",
+      "actor": "hero",
+      "as": "c192",
+      "entry": 162762,
+      "distance": 5,
+      "unowned": true
+    },
+    {
+      "action": "wait",
+      "ms": 500
+    },
+    {
+      "action": "set_health",
+      "actor": "hero",
+      "value": 50000000,
+      "maximum": 50000000
+    },
+    {
+      "action": "attack_nearby",
+      "actor": "hero",
+      "label": "Kill 23: Darkandle Kobold",
+      "entry": 162762,
+      "radius": 30,
+      "kill": true,
+      "all": true
+    },
+    {
+      "action": "summon",
+      "actor": "hero",
+      "as": "c193",
+      "entry": 162762,
+      "distance": 5,
+      "unowned": true
+    },
+    {
+      "action": "summon",
+      "actor": "hero",
+      "as": "c194",
+      "entry": 162762,
+      "distance": 5,
+      "unowned": true
+    },
+    {
+      "action": "summon",
+      "actor": "hero",
+      "as": "c195",
+      "entry": 162762,
+      "distance": 5,
+      "unowned": true
+    },
+    {
+      "action": "summon",
+      "actor": "hero",
+      "as": "c196",
+      "entry": 162762,
+      "distance": 5,
+      "unowned": true
+    },
+    {
+      "action": "summon",
+      "actor": "hero",
+      "as": "c197",
+      "entry": 162762,
+      "distance": 5,
+      "unowned": true
+    },
+    {
+      "action": "summon",
+      "actor": "hero",
+      "as": "c198",
+      "entry": 162762,
+      "distance": 5,
+      "unowned": true
+    },
+    {
+      "action": "summon",
+      "actor": "hero",
+      "as": "c199",
+      "entry": 162762,
+      "distance": 5,
+      "unowned": true
+    },
+    {
+      "action": "summon",
+      "actor": "hero",
+      "as": "c200",
+      "entry": 162762,
+      "distance": 5,
+      "unowned": true
+    },
+    {
+      "action": "summon",
+      "actor": "hero",
+      "as": "c201",
+      "entry": 162762,
+      "distance": 5,
+      "unowned": true
+    },
+    {
+      "action": "summon",
+      "actor": "hero",
+      "as": "c202",
+      "entry": 162762,
+      "distance": 5,
+      "unowned": true
+    },
+    {
+      "action": "summon",
+      "actor": "hero",
+      "as": "c203",
+      "entry": 162762,
+      "distance": 5,
+      "unowned": true
+    },
+    {
+      "action": "summon",
+      "actor": "hero",
+      "as": "c204",
+      "entry": 162762,
+      "distance": 5,
+      "unowned": true
+    },
+    {
+      "action": "summon",
+      "actor": "hero",
+      "as": "c205",
+      "entry": 162762,
+      "distance": 5,
+      "unowned": true
+    },
+    {
+      "action": "summon",
+      "actor": "hero",
+      "as": "c206",
+      "entry": 162762,
+      "distance": 5,
+      "unowned": true
+    },
+    {
+      "action": "summon",
+      "actor": "hero",
+      "as": "c207",
+      "entry": 162762,
+      "distance": 5,
+      "unowned": true
+    },
+    {
+      "action": "summon",
+      "actor": "hero",
+      "as": "c208",
+      "entry": 162762,
+      "distance": 5,
+      "unowned": true
+    },
+    {
+      "action": "summon",
+      "actor": "hero",
+      "as": "c209",
+      "entry": 162762,
+      "distance": 5,
+      "unowned": true
+    },
+    {
+      "action": "summon",
+      "actor": "hero",
+      "as": "c210",
+      "entry": 162762,
+      "distance": 5,
+      "unowned": true
+    },
+    {
+      "action": "summon",
+      "actor": "hero",
+      "as": "c211",
+      "entry": 162762,
+      "distance": 5,
+      "unowned": true
+    },
+    {
+      "action": "summon",
+      "actor": "hero",
+      "as": "c212",
+      "entry": 162762,
+      "distance": 5,
+      "unowned": true
+    },
+    {
+      "action": "summon",
+      "actor": "hero",
+      "as": "c213",
+      "entry": 162762,
+      "distance": 5,
+      "unowned": true
+    },
+    {
+      "action": "summon",
+      "actor": "hero",
+      "as": "c214",
+      "entry": 162762,
+      "distance": 5,
+      "unowned": true
+    },
+    {
+      "action": "summon",
+      "actor": "hero",
+      "as": "c215",
+      "entry": 162762,
+      "distance": 5,
+      "unowned": true
+    },
+    {
+      "action": "wait",
+      "ms": 500
+    },
+    {
+      "action": "set_health",
+      "actor": "hero",
+      "value": 50000000,
+      "maximum": 50000000
+    },
+    {
+      "action": "attack_nearby",
+      "actor": "hero",
+      "label": "Kill 23: Darkandle Kobold",
+      "entry": 162762,
+      "radius": 30,
+      "kill": true,
+      "all": true
+    },
+    {
+      "action": "summon",
+      "actor": "hero",
+      "as": "c216",
+      "entry": 162762,
+      "distance": 5,
+      "unowned": true
+    },
+    {
+      "action": "summon",
+      "actor": "hero",
+      "as": "c217",
+      "entry": 162762,
+      "distance": 5,
+      "unowned": true
+    },
+    {
+      "action": "summon",
+      "actor": "hero",
+      "as": "c218",
+      "entry": 162762,
+      "distance": 5,
+      "unowned": true
+    },
+    {
+      "action": "summon",
+      "actor": "hero",
+      "as": "c219",
+      "entry": 162762,
+      "distance": 5,
+      "unowned": true
+    },
+    {
+      "action": "summon",
+      "actor": "hero",
+      "as": "c220",
+      "entry": 162762,
+      "distance": 5,
+      "unowned": true
+    },
+    {
+      "action": "summon",
+      "actor": "hero",
+      "as": "c221",
+      "entry": 162762,
+      "distance": 5,
+      "unowned": true
+    },
+    {
+      "action": "summon",
+      "actor": "hero",
+      "as": "c222",
+      "entry": 162762,
+      "distance": 5,
+      "unowned": true
+    },
+    {
+      "action": "summon",
+      "actor": "hero",
+      "as": "c223",
+      "entry": 162762,
+      "distance": 5,
+      "unowned": true
+    },
+    {
+      "action": "summon",
+      "actor": "hero",
+      "as": "c224",
+      "entry": 162762,
+      "distance": 5,
+      "unowned": true
+    },
+    {
+      "action": "summon",
+      "actor": "hero",
+      "as": "c225",
+      "entry": 162762,
+      "distance": 5,
+      "unowned": true
+    },
+    {
+      "action": "summon",
+      "actor": "hero",
+      "as": "c226",
+      "entry": 162762,
+      "distance": 5,
+      "unowned": true
+    },
+    {
+      "action": "summon",
+      "actor": "hero",
+      "as": "c227",
+      "entry": 162762,
+      "distance": 5,
+      "unowned": true
+    },
+    {
+      "action": "summon",
+      "actor": "hero",
+      "as": "c228",
+      "entry": 162762,
+      "distance": 5,
+      "unowned": true
+    },
+    {
+      "action": "summon",
+      "actor": "hero",
+      "as": "c229",
+      "entry": 162762,
+      "distance": 5,
+      "unowned": true
+    },
+    {
+      "action": "summon",
+      "actor": "hero",
+      "as": "c230",
+      "entry": 162762,
+      "distance": 5,
+      "unowned": true
+    },
+    {
+      "action": "summon",
+      "actor": "hero",
+      "as": "c231",
+      "entry": 162762,
+      "distance": 5,
+      "unowned": true
+    },
+    {
+      "action": "summon",
+      "actor": "hero",
+      "as": "c232",
+      "entry": 162762,
+      "distance": 5,
+      "unowned": true
+    },
+    {
+      "action": "summon",
+      "actor": "hero",
+      "as": "c233",
+      "entry": 162762,
+      "distance": 5,
+      "unowned": true
+    },
+    {
+      "action": "summon",
+      "actor": "hero",
+      "as": "c234",
+      "entry": 162762,
+      "distance": 5,
+      "unowned": true
+    },
+    {
+      "action": "summon",
+      "actor": "hero",
+      "as": "c235",
+      "entry": 162762,
+      "distance": 5,
+      "unowned": true
+    },
+    {
+      "action": "summon",
+      "actor": "hero",
+      "as": "c236",
+      "entry": 162762,
+      "distance": 5,
+      "unowned": true
+    },
+    {
+      "action": "summon",
+      "actor": "hero",
+      "as": "c237",
+      "entry": 162762,
+      "distance": 5,
+      "unowned": true
+    },
+    {
+      "action": "summon",
+      "actor": "hero",
+      "as": "c238",
+      "entry": 162762,
+      "distance": 5,
+      "unowned": true
+    },
+    {
+      "action": "wait",
+      "ms": 500
+    },
+    {
+      "action": "set_health",
+      "actor": "hero",
+      "value": 50000000,
+      "maximum": 50000000
+    },
+    {
+      "action": "attack_nearby",
+      "actor": "hero",
+      "label": "Kill 23: Darkandle Kobold",
+      "entry": 162762,
+      "radius": 30,
+      "kill": true,
+      "all": true
+    },
+    {
+      "action": "summon",
+      "actor": "hero",
+      "as": "c239",
+      "entry": 162762,
+      "distance": 5,
+      "unowned": true
+    },
+    {
+      "action": "summon",
+      "actor": "hero",
+      "as": "c240",
+      "entry": 162762,
+      "distance": 5,
+      "unowned": true
+    },
+    {
+      "action": "summon",
+      "actor": "hero",
+      "as": "c241",
+      "entry": 162762,
+      "distance": 5,
+      "unowned": true
+    },
+    {
+      "action": "summon",
+      "actor": "hero",
+      "as": "c242",
+      "entry": 162762,
+      "distance": 5,
+      "unowned": true
+    },
+    {
+      "action": "summon",
+      "actor": "hero",
+      "as": "c243",
+      "entry": 162762,
+      "distance": 5,
+      "unowned": true
+    },
+    {
+      "action": "summon",
+      "actor": "hero",
+      "as": "c244",
+      "entry": 162762,
+      "distance": 5,
+      "unowned": true
+    },
+    {
+      "action": "summon",
+      "actor": "hero",
+      "as": "c245",
+      "entry": 162762,
+      "distance": 5,
+      "unowned": true
+    },
+    {
+      "action": "summon",
+      "actor": "hero",
+      "as": "c246",
+      "entry": 162762,
+      "distance": 5,
+      "unowned": true
+    },
+    {
+      "action": "summon",
+      "actor": "hero",
+      "as": "c247",
+      "entry": 162762,
+      "distance": 5,
+      "unowned": true
+    },
+    {
+      "action": "summon",
+      "actor": "hero",
+      "as": "c248",
+      "entry": 162762,
+      "distance": 5,
+      "unowned": true
+    },
+    {
+      "action": "summon",
+      "actor": "hero",
+      "as": "c249",
+      "entry": 162762,
+      "distance": 5,
+      "unowned": true
+    },
+    {
+      "action": "wait",
+      "ms": 500
+    },
+    {
+      "action": "set_health",
+      "actor": "hero",
+      "value": 50000000,
+      "maximum": 50000000
+    },
+    {
+      "action": "attack_nearby",
+      "actor": "hero",
+      "label": "Kill 11: Darkandle Kobold",
+      "entry": 162762,
+      "radius": 30,
+      "kill": true,
+      "all": true
+    },
+    {
+      "action": "assert",
+      "actor": "hero",
+      "label": "Extinguish Darkandles counts 149 of 150",
+      "metric": "achievement_criteria_progress",
+      "equals": 149,
+      "within_ms": 5000,
+      "criteria": 90005
+    },
+    {
+      "action": "assert",
+      "actor": "hero",
+      "label": "Heroic: Extinguish Darkandles counts 149 of 150",
+      "metric": "achievement_criteria_progress",
+      "equals": 149,
+      "within_ms": 5000,
+      "criteria": 90043
+    },
+    {
+      "action": "assert",
+      "actor": "hero",
+      "label": "Mythic: Extinguish Darkandles counts 149 of 150",
+      "metric": "achievement_criteria_progress",
+      "equals": 149,
+      "within_ms": 5000,
+      "criteria": 90081
+    },
+    {
+      "action": "assert",
+      "actor": "hero",
+      "label": "Extinguish Darkandles is not earned yet",
+      "metric": "has_achievement",
+      "equals": 0,
+      "within_ms": 5000,
+      "achievement": 90005
+    },
+    {
+      "action": "assert",
+      "actor": "hero",
+      "label": "Heroic: Extinguish Darkandles is not earned yet",
+      "metric": "has_achievement",
+      "equals": 0,
+      "within_ms": 5000,
+      "achievement": 90025
+    },
+    {
+      "action": "assert",
+      "actor": "hero",
+      "label": "Mythic: Extinguish Darkandles is not earned yet",
+      "metric": "has_achievement",
+      "equals": 0,
+      "within_ms": 5000,
+      "achievement": 90045
+    },
+    {
+      "action": "summon",
+      "actor": "hero",
+      "as": "c250",
+      "entry": 162762,
+      "distance": 5,
+      "unowned": true
+    },
+    {
+      "action": "wait",
+      "ms": 500
+    },
+    {
+      "action": "attack_nearby",
+      "actor": "hero",
+      "label": "Kill the last Darkandle Kobold",
+      "entry": 162762,
+      "radius": 30,
+      "kill": true
+    },
+    {
+      "action": "assert",
+      "actor": "hero",
+      "label": "Extinguish Darkandles is earned",
+      "metric": "has_achievement",
+      "equals": 1,
+      "within_ms": 5000,
+      "achievement": 90005
+    },
+    {
+      "action": "assert",
+      "actor": "hero",
+      "label": "Heroic: Extinguish Darkandles is earned",
+      "metric": "has_achievement",
+      "equals": 1,
+      "within_ms": 5000,
+      "achievement": 90025
+    },
+    {
+      "action": "assert",
+      "actor": "hero",
+      "label": "Mythic: Extinguish Darkandles is earned",
+      "metric": "has_achievement",
+      "equals": 1,
+      "within_ms": 5000,
+      "achievement": 90045
+    },
+    {
+      "action": "summon",
+      "actor": "hero",
+      "as": "c251",
+      "entry": 162748,
+      "distance": 5,
+      "unowned": true
+    },
+    {
+      "action": "summon",
+      "actor": "hero",
+      "as": "c252",
+      "entry": 162748,
+      "distance": 5,
+      "unowned": true
+    },
+    {
+      "action": "summon",
+      "actor": "hero",
+      "as": "c253",
+      "entry": 162748,
+      "distance": 5,
+      "unowned": true
+    },
+    {
+      "action": "summon",
+      "actor": "hero",
+      "as": "c254",
+      "entry": 162748,
+      "distance": 5,
+      "unowned": true
+    },
+    {
+      "action": "summon",
+      "actor": "hero",
+      "as": "c255",
+      "entry": 162748,
+      "distance": 5,
+      "unowned": true
+    },
+    {
+      "action": "summon",
+      "actor": "hero",
+      "as": "c256",
+      "entry": 162748,
+      "distance": 5,
+      "unowned": true
+    },
+    {
+      "action": "summon",
+      "actor": "hero",
+      "as": "c257",
+      "entry": 162748,
+      "distance": 5,
+      "unowned": true
+    },
+    {
+      "action": "summon",
+      "actor": "hero",
+      "as": "c258",
+      "entry": 162748,
+      "distance": 5,
+      "unowned": true
+    },
+    {
+      "action": "summon",
+      "actor": "hero",
+      "as": "c259",
+      "entry": 162748,
+      "distance": 5,
+      "unowned": true
+    },
+    {
+      "action": "summon",
+      "actor": "hero",
+      "as": "c260",
+      "entry": 162748,
+      "distance": 5,
+      "unowned": true
+    },
+    {
+      "action": "summon",
+      "actor": "hero",
+      "as": "c261",
+      "entry": 162748,
+      "distance": 5,
+      "unowned": true
+    },
+    {
+      "action": "summon",
+      "actor": "hero",
+      "as": "c262",
+      "entry": 162748,
+      "distance": 5,
+      "unowned": true
+    },
+    {
+      "action": "summon",
+      "actor": "hero",
+      "as": "c263",
+      "entry": 162748,
+      "distance": 5,
+      "unowned": true
+    },
+    {
+      "action": "summon",
+      "actor": "hero",
+      "as": "c264",
+      "entry": 162748,
+      "distance": 5,
+      "unowned": true
+    },
+    {
+      "action": "summon",
+      "actor": "hero",
+      "as": "c265",
+      "entry": 162748,
+      "distance": 5,
+      "unowned": true
+    },
+    {
+      "action": "summon",
+      "actor": "hero",
+      "as": "c266",
+      "entry": 162748,
+      "distance": 5,
+      "unowned": true
+    },
+    {
+      "action": "summon",
+      "actor": "hero",
+      "as": "c267",
+      "entry": 162748,
+      "distance": 5,
+      "unowned": true
+    },
+    {
+      "action": "summon",
+      "actor": "hero",
+      "as": "c268",
+      "entry": 162748,
+      "distance": 5,
+      "unowned": true
+    },
+    {
+      "action": "summon",
+      "actor": "hero",
+      "as": "c269",
+      "entry": 162748,
+      "distance": 5,
+      "unowned": true
+    },
+    {
+      "action": "summon",
+      "actor": "hero",
+      "as": "c270",
+      "entry": 162748,
+      "distance": 5,
+      "unowned": true
+    },
+    {
+      "action": "summon",
+      "actor": "hero",
+      "as": "c271",
+      "entry": 162748,
+      "distance": 5,
+      "unowned": true
+    },
+    {
+      "action": "summon",
+      "actor": "hero",
+      "as": "c272",
+      "entry": 162748,
+      "distance": 5,
+      "unowned": true
+    },
+    {
+      "action": "summon",
+      "actor": "hero",
+      "as": "c273",
+      "entry": 162748,
+      "distance": 5,
+      "unowned": true
+    },
+    {
+      "action": "wait",
+      "ms": 500
+    },
+    {
+      "action": "set_health",
+      "actor": "hero",
+      "value": 50000000,
+      "maximum": 50000000
+    },
+    {
+      "action": "attack_nearby",
+      "actor": "hero",
+      "label": "Kill 23: Shadow Projection",
+      "entry": 162748,
+      "radius": 30,
+      "kill": true,
+      "all": true
+    },
+    {
+      "action": "summon",
+      "actor": "hero",
+      "as": "c274",
+      "entry": 162748,
+      "distance": 5,
+      "unowned": true
+    },
+    {
+      "action": "summon",
+      "actor": "hero",
+      "as": "c275",
+      "entry": 162748,
+      "distance": 5,
+      "unowned": true
+    },
+    {
+      "action": "summon",
+      "actor": "hero",
+      "as": "c276",
+      "entry": 162748,
+      "distance": 5,
+      "unowned": true
+    },
+    {
+      "action": "summon",
+      "actor": "hero",
+      "as": "c277",
+      "entry": 162748,
+      "distance": 5,
+      "unowned": true
+    },
+    {
+      "action": "summon",
+      "actor": "hero",
+      "as": "c278",
+      "entry": 162748,
+      "distance": 5,
+      "unowned": true
+    },
+    {
+      "action": "summon",
+      "actor": "hero",
+      "as": "c279",
+      "entry": 162748,
+      "distance": 5,
+      "unowned": true
+    },
+    {
+      "action": "summon",
+      "actor": "hero",
+      "as": "c280",
+      "entry": 162748,
+      "distance": 5,
+      "unowned": true
+    },
+    {
+      "action": "summon",
+      "actor": "hero",
+      "as": "c281",
+      "entry": 162748,
+      "distance": 5,
+      "unowned": true
+    },
+    {
+      "action": "summon",
+      "actor": "hero",
+      "as": "c282",
+      "entry": 162748,
+      "distance": 5,
+      "unowned": true
+    },
+    {
+      "action": "summon",
+      "actor": "hero",
+      "as": "c283",
+      "entry": 162748,
+      "distance": 5,
+      "unowned": true
+    },
+    {
+      "action": "summon",
+      "actor": "hero",
+      "as": "c284",
+      "entry": 162748,
+      "distance": 5,
+      "unowned": true
+    },
+    {
+      "action": "summon",
+      "actor": "hero",
+      "as": "c285",
+      "entry": 162748,
+      "distance": 5,
+      "unowned": true
+    },
+    {
+      "action": "summon",
+      "actor": "hero",
+      "as": "c286",
+      "entry": 162748,
+      "distance": 5,
+      "unowned": true
+    },
+    {
+      "action": "summon",
+      "actor": "hero",
+      "as": "c287",
+      "entry": 162748,
+      "distance": 5,
+      "unowned": true
+    },
+    {
+      "action": "summon",
+      "actor": "hero",
+      "as": "c288",
+      "entry": 162748,
+      "distance": 5,
+      "unowned": true
+    },
+    {
+      "action": "summon",
+      "actor": "hero",
+      "as": "c289",
+      "entry": 162748,
+      "distance": 5,
+      "unowned": true
+    },
+    {
+      "action": "summon",
+      "actor": "hero",
+      "as": "c290",
+      "entry": 162748,
+      "distance": 5,
+      "unowned": true
+    },
+    {
+      "action": "summon",
+      "actor": "hero",
+      "as": "c291",
+      "entry": 162748,
+      "distance": 5,
+      "unowned": true
+    },
+    {
+      "action": "summon",
+      "actor": "hero",
+      "as": "c292",
+      "entry": 162748,
+      "distance": 5,
+      "unowned": true
+    },
+    {
+      "action": "summon",
+      "actor": "hero",
+      "as": "c293",
+      "entry": 162748,
+      "distance": 5,
+      "unowned": true
+    },
+    {
+      "action": "summon",
+      "actor": "hero",
+      "as": "c294",
+      "entry": 162748,
+      "distance": 5,
+      "unowned": true
+    },
+    {
+      "action": "summon",
+      "actor": "hero",
+      "as": "c295",
+      "entry": 162748,
+      "distance": 5,
+      "unowned": true
+    },
+    {
+      "action": "summon",
+      "actor": "hero",
+      "as": "c296",
+      "entry": 162748,
+      "distance": 5,
+      "unowned": true
+    },
+    {
+      "action": "wait",
+      "ms": 500
+    },
+    {
+      "action": "set_health",
+      "actor": "hero",
+      "value": 50000000,
+      "maximum": 50000000
+    },
+    {
+      "action": "attack_nearby",
+      "actor": "hero",
+      "label": "Kill 23: Shadow Projection",
+      "entry": 162748,
+      "radius": 30,
+      "kill": true,
+      "all": true
+    },
+    {
+      "action": "summon",
+      "actor": "hero",
+      "as": "c297",
+      "entry": 162748,
+      "distance": 5,
+      "unowned": true
+    },
+    {
+      "action": "summon",
+      "actor": "hero",
+      "as": "c298",
+      "entry": 162748,
+      "distance": 5,
+      "unowned": true
+    },
+    {
+      "action": "summon",
+      "actor": "hero",
+      "as": "c299",
+      "entry": 162748,
+      "distance": 5,
+      "unowned": true
+    },
+    {
+      "action": "summon",
+      "actor": "hero",
+      "as": "c300",
+      "entry": 162748,
+      "distance": 5,
+      "unowned": true
+    },
+    {
+      "action": "summon",
+      "actor": "hero",
+      "as": "c301",
+      "entry": 162748,
+      "distance": 5,
+      "unowned": true
+    },
+    {
+      "action": "summon",
+      "actor": "hero",
+      "as": "c302",
+      "entry": 162748,
+      "distance": 5,
+      "unowned": true
+    },
+    {
+      "action": "summon",
+      "actor": "hero",
+      "as": "c303",
+      "entry": 162748,
+      "distance": 5,
+      "unowned": true
+    },
+    {
+      "action": "summon",
+      "actor": "hero",
+      "as": "c304",
+      "entry": 162748,
+      "distance": 5,
+      "unowned": true
+    },
+    {
+      "action": "summon",
+      "actor": "hero",
+      "as": "c305",
+      "entry": 162748,
+      "distance": 5,
+      "unowned": true
+    },
+    {
+      "action": "summon",
+      "actor": "hero",
+      "as": "c306",
+      "entry": 162748,
+      "distance": 5,
+      "unowned": true
+    },
+    {
+      "action": "summon",
+      "actor": "hero",
+      "as": "c307",
+      "entry": 162748,
+      "distance": 5,
+      "unowned": true
+    },
+    {
+      "action": "summon",
+      "actor": "hero",
+      "as": "c308",
+      "entry": 162748,
+      "distance": 5,
+      "unowned": true
+    },
+    {
+      "action": "summon",
+      "actor": "hero",
+      "as": "c309",
+      "entry": 162748,
+      "distance": 5,
+      "unowned": true
+    },
+    {
+      "action": "summon",
+      "actor": "hero",
+      "as": "c310",
+      "entry": 162748,
+      "distance": 5,
+      "unowned": true
+    },
+    {
+      "action": "summon",
+      "actor": "hero",
+      "as": "c311",
+      "entry": 162748,
+      "distance": 5,
+      "unowned": true
+    },
+    {
+      "action": "summon",
+      "actor": "hero",
+      "as": "c312",
+      "entry": 162748,
+      "distance": 5,
+      "unowned": true
+    },
+    {
+      "action": "summon",
+      "actor": "hero",
+      "as": "c313",
+      "entry": 162748,
+      "distance": 5,
+      "unowned": true
+    },
+    {
+      "action": "summon",
+      "actor": "hero",
+      "as": "c314",
+      "entry": 162748,
+      "distance": 5,
+      "unowned": true
+    },
+    {
+      "action": "summon",
+      "actor": "hero",
+      "as": "c315",
+      "entry": 162748,
+      "distance": 5,
+      "unowned": true
+    },
+    {
+      "action": "summon",
+      "actor": "hero",
+      "as": "c316",
+      "entry": 162748,
+      "distance": 5,
+      "unowned": true
+    },
+    {
+      "action": "summon",
+      "actor": "hero",
+      "as": "c317",
+      "entry": 162748,
+      "distance": 5,
+      "unowned": true
+    },
+    {
+      "action": "summon",
+      "actor": "hero",
+      "as": "c318",
+      "entry": 162748,
+      "distance": 5,
+      "unowned": true
+    },
+    {
+      "action": "wait",
+      "ms": 500
+    },
+    {
+      "action": "set_health",
+      "actor": "hero",
+      "value": 50000000,
+      "maximum": 50000000
+    },
+    {
+      "action": "attack_nearby",
+      "actor": "hero",
+      "label": "Kill 22: Shadow Projection",
+      "entry": 162748,
+      "radius": 30,
+      "kill": true,
+      "all": true
+    },
+    {
+      "action": "assert",
+      "actor": "hero",
+      "label": "Hands Off! counts 68 of 69",
+      "metric": "achievement_criteria_progress",
+      "equals": 68,
+      "within_ms": 5000,
+      "criteria": 90006
+    },
+    {
+      "action": "assert",
+      "actor": "hero",
+      "label": "Heroic: Hands Off! counts 68 of 69",
+      "metric": "achievement_criteria_progress",
+      "equals": 68,
+      "within_ms": 5000,
+      "criteria": 90044
+    },
+    {
+      "action": "assert",
+      "actor": "hero",
+      "label": "Mythic: Hands Off! counts 68 of 69",
+      "metric": "achievement_criteria_progress",
+      "equals": 68,
+      "within_ms": 5000,
+      "criteria": 90082
+    },
+    {
+      "action": "assert",
+      "actor": "hero",
+      "label": "Hands Off! is not earned yet",
+      "metric": "has_achievement",
+      "equals": 0,
+      "within_ms": 5000,
+      "achievement": 90006
+    },
+    {
+      "action": "assert",
+      "actor": "hero",
+      "label": "Heroic: Hands Off! is not earned yet",
+      "metric": "has_achievement",
+      "equals": 0,
+      "within_ms": 5000,
+      "achievement": 90026
+    },
+    {
+      "action": "assert",
+      "actor": "hero",
+      "label": "Mythic: Hands Off! is not earned yet",
+      "metric": "has_achievement",
+      "equals": 0,
+      "within_ms": 5000,
+      "achievement": 90046
+    },
+    {
+      "action": "summon",
+      "actor": "hero",
+      "as": "c319",
+      "entry": 162748,
+      "distance": 5,
+      "unowned": true
+    },
+    {
+      "action": "wait",
+      "ms": 500
+    },
+    {
+      "action": "attack_nearby",
+      "actor": "hero",
+      "label": "Kill the last Shadow Projection",
+      "entry": 162748,
+      "radius": 30,
+      "kill": true
+    },
+    {
+      "action": "assert",
+      "actor": "hero",
+      "label": "Hands Off! is earned",
+      "metric": "has_achievement",
+      "equals": 1,
+      "within_ms": 5000,
+      "achievement": 90006
+    },
+    {
+      "action": "assert",
+      "actor": "hero",
+      "label": "Heroic: Hands Off! is earned",
+      "metric": "has_achievement",
+      "equals": 1,
+      "within_ms": 5000,
+      "achievement": 90026
+    },
+    {
+      "action": "assert",
+      "actor": "hero",
+      "label": "Mythic: Hands Off! is earned",
+      "metric": "has_achievement",
+      "equals": 1,
+      "within_ms": 5000,
+      "achievement": 90046
+    },
+    {
+      "action": "summon",
+      "actor": "hero",
+      "as": "c320",
+      "entry": 162999,
+      "distance": 5,
+      "unowned": true
+    },
+    {
+      "action": "summon",
+      "actor": "hero",
+      "as": "c321",
+      "entry": 162999,
+      "distance": 5,
+      "unowned": true
+    },
+    {
+      "action": "summon",
+      "actor": "hero",
+      "as": "c322",
+      "entry": 162999,
+      "distance": 5,
+      "unowned": true
+    },
+    {
+      "action": "summon",
+      "actor": "hero",
+      "as": "c323",
+      "entry": 162999,
+      "distance": 5,
+      "unowned": true
+    },
+    {
+      "action": "wait",
+      "ms": 500
+    },
+    {
+      "action": "set_health",
+      "actor": "hero",
+      "value": 50000000,
+      "maximum": 50000000
+    },
+    {
+      "action": "attack_nearby",
+      "actor": "hero",
+      "label": "Kill 4: Inquisitorial Confessor Konrad",
+      "entry": 162999,
+      "radius": 30,
+      "kill": true,
+      "all": true
+    },
+    {
+      "action": "assert",
+      "actor": "hero",
+      "label": "Silence the Confessor counts 4 of 5",
+      "metric": "achievement_criteria_progress",
+      "equals": 4,
+      "within_ms": 5000,
+      "criteria": 90007
+    },
+    {
+      "action": "assert",
+      "actor": "hero",
+      "label": "Heroic: Silence the Confessor counts 4 of 5",
+      "metric": "achievement_criteria_progress",
+      "equals": 4,
+      "within_ms": 5000,
+      "criteria": 90045
+    },
+    {
+      "action": "assert",
+      "actor": "hero",
+      "label": "Mythic: Silence the Confessor counts 4 of 5",
+      "metric": "achievement_criteria_progress",
+      "equals": 4,
+      "within_ms": 5000,
+      "criteria": 90083
+    },
+    {
+      "action": "assert",
+      "actor": "hero",
+      "label": "Silence the Confessor is not earned yet",
+      "metric": "has_achievement",
+      "equals": 0,
+      "within_ms": 5000,
+      "achievement": 90007
+    },
+    {
+      "action": "assert",
+      "actor": "hero",
+      "label": "Heroic: Silence the Confessor is not earned yet",
+      "metric": "has_achievement",
+      "equals": 0,
+      "within_ms": 5000,
+      "achievement": 90027
+    },
+    {
+      "action": "assert",
+      "actor": "hero",
+      "label": "Mythic: Silence the Confessor is not earned yet",
+      "metric": "has_achievement",
+      "equals": 0,
+      "within_ms": 5000,
+      "achievement": 90047
+    },
+    {
+      "action": "summon",
+      "actor": "hero",
+      "as": "c324",
+      "entry": 162999,
+      "distance": 5,
+      "unowned": true
+    },
+    {
+      "action": "wait",
+      "ms": 500
+    },
+    {
+      "action": "attack_nearby",
+      "actor": "hero",
+      "label": "Kill the last Inquisitorial Confessor Konrad",
+      "entry": 162999,
+      "radius": 30,
+      "kill": true
+    },
+    {
+      "action": "assert",
+      "actor": "hero",
+      "label": "Silence the Confessor is earned",
+      "metric": "has_achievement",
+      "equals": 1,
+      "within_ms": 5000,
+      "achievement": 90007
+    },
+    {
+      "action": "assert",
+      "actor": "hero",
+      "label": "Heroic: Silence the Confessor is earned",
+      "metric": "has_achievement",
+      "equals": 1,
+      "within_ms": 5000,
+      "achievement": 90027
+    },
+    {
+      "action": "assert",
+      "actor": "hero",
+      "label": "Mythic: Silence the Confessor is earned",
+      "metric": "has_achievement",
+      "equals": 1,
+      "within_ms": 5000,
+      "achievement": 90047
+    },
+    {
+      "action": "summon",
+      "actor": "hero",
+      "as": "deceiver",
+      "entry": 162704,
+      "distance": 12,
+      "unowned": true
+    },
+    {
+      "action": "assert",
+      "label": "SETUP: the Deceiver emerges",
+      "actor": "deceiver",
+      "metric": "display_id",
+      "equals": 138704,
+      "within_ms": 25000
+    },
+    {
+      "action": "wait",
+      "ms": 3000
+    },
+    {
+      "action": "attack_nearby",
+      "actor": "hero",
+      "label": "Kill The Deceiver's Presence",
+      "entry": 162704,
+      "radius": 40,
+      "kill": true
+    },
+    {
+      "action": "assert",
+      "actor": "hero",
+      "label": "The Deceiver's Presence is earned",
+      "metric": "has_achievement",
+      "equals": 1,
+      "within_ms": 5000,
+      "achievement": 90003
+    },
+    {
+      "action": "assert",
+      "actor": "hero",
+      "label": "Heroic: The Deceiver's Presence is earned",
+      "metric": "has_achievement",
+      "equals": 1,
+      "within_ms": 5000,
+      "achievement": 90023
+    },
+    {
+      "action": "assert",
+      "actor": "hero",
+      "label": "Mythic: The Deceiver's Presence is earned",
+      "metric": "has_achievement",
+      "equals": 1,
+      "within_ms": 5000,
+      "achievement": 90043
+    },
+    {
+      "action": "teleport",
+      "actor": "hero",
+      "label": "Merciless Echo's room",
+      "map": 936,
+      "x": -6800.0,
+      "y": -5805.8,
+      "z": 169.5,
+      "ignore_access": true
+    },
+    {
+      "action": "assert",
+      "actor": "hero",
+      "label": "SETUP: inside",
+      "metric": "map_id",
+      "equals": 936,
+      "within_ms": 15000
+    },
+    {
+      "action": "set_health",
+      "actor": "hero",
+      "value": 50000000,
+      "maximum": 50000000
+    },
+    {
+      "action": "wait",
+      "ms": 1500
+    },
+    {
+      "action": "wait",
+      "ms": 20000
+    },
+    {
+      "action": "attack_nearby",
+      "actor": "hero",
+      "label": "Kill Merciless Echo",
+      "entry": 162700,
+      "radius": 40,
+      "kill": true
+    },
+    {
+      "action": "assert",
+      "actor": "hero",
+      "label": "Merciless Echo is earned",
+      "metric": "has_achievement",
+      "equals": 1,
+      "within_ms": 5000,
+      "achievement": 90001
+    },
+    {
+      "action": "assert",
+      "actor": "hero",
+      "label": "Heroic: Merciless Echo is earned",
+      "metric": "has_achievement",
+      "equals": 1,
+      "within_ms": 5000,
+      "achievement": 90021
+    },
+    {
+      "action": "assert",
+      "actor": "hero",
+      "label": "Mythic: Merciless Echo is earned",
+      "metric": "has_achievement",
+      "equals": 1,
+      "within_ms": 5000,
+      "achievement": 90041
+    },
+    {
+      "action": "assert",
+      "actor": "hero",
+      "label": "Vaults Cleaned is not earned yet",
+      "metric": "has_achievement",
+      "equals": 0,
+      "within_ms": 5000,
+      "achievement": 90009
+    },
+    {
+      "action": "assert",
+      "actor": "hero",
+      "label": "Heroic: Vaults Cleaned is not earned yet",
+      "metric": "has_achievement",
+      "equals": 0,
+      "within_ms": 5000,
+      "achievement": 90029
+    },
+    {
+      "action": "assert",
+      "actor": "hero",
+      "label": "Mythic: Vaults Cleaned is not earned yet",
+      "metric": "has_achievement",
+      "equals": 0,
+      "within_ms": 5000,
+      "achievement": 90049
+    },
+    {
+      "action": "teleport",
+      "actor": "hero",
+      "label": "Darkandle's arena",
+      "map": 936,
+      "x": -6495.0,
+      "y": -5964.0,
+      "z": 138.3,
+      "ignore_access": true
+    },
+    {
+      "action": "assert",
+      "actor": "hero",
+      "label": "SETUP: inside",
+      "metric": "map_id",
+      "equals": 936,
+      "within_ms": 15000
+    },
+    {
+      "action": "set_health",
+      "actor": "hero",
+      "value": 50000000,
+      "maximum": 50000000
+    },
+    {
+      "action": "wait",
+      "ms": 1500
+    },
+    {
+      "action": "wait",
+      "ms": 15000
+    },
+    {
+      "action": "attack_nearby",
+      "actor": "hero",
+      "label": "Kill His Majesty Darkandle",
+      "entry": 162703,
+      "radius": 40,
+      "kill": true
+    },
+    {
+      "action": "assert",
+      "actor": "hero",
+      "label": "His Majesty Darkandle is earned",
+      "metric": "has_achievement",
+      "equals": 1,
+      "within_ms": 5000,
+      "achievement": 90002
+    },
+    {
+      "action": "assert",
+      "actor": "hero",
+      "label": "Heroic: His Majesty Darkandle is earned",
+      "metric": "has_achievement",
+      "equals": 1,
+      "within_ms": 5000,
+      "achievement": 90022
+    },
+    {
+      "action": "assert",
+      "actor": "hero",
+      "label": "Mythic: His Majesty Darkandle is earned",
+      "metric": "has_achievement",
+      "equals": 1,
+      "within_ms": 5000,
+      "achievement": 90042
+    },
+    {
+      "action": "assert",
+      "actor": "hero",
+      "label": "Vaults Cleaned is earned",
+      "metric": "has_achievement",
+      "equals": 1,
+      "within_ms": 5000,
+      "achievement": 90009
+    },
+    {
+      "action": "assert",
+      "actor": "hero",
+      "label": "Heroic: Vaults Cleaned is earned",
+      "metric": "has_achievement",
+      "equals": 1,
+      "within_ms": 5000,
+      "achievement": 90029
+    },
+    {
+      "action": "assert",
+      "actor": "hero",
+      "label": "Mythic: Vaults Cleaned is earned",
+      "metric": "has_achievement",
+      "equals": 1,
+      "within_ms": 5000,
+      "achievement": 90049
+    },
+    {
+      "action": "teleport",
+      "actor": "hero",
+      "label": "The Kobold Treasure",
+      "map": 936,
+      "x": -6525.54,
+      "y": -5883.16,
+      "z": 165.08,
+      "ignore_access": true
+    },
+    {
+      "action": "assert",
+      "actor": "hero",
+      "label": "SETUP: inside",
+      "metric": "map_id",
+      "equals": 936,
+      "within_ms": 15000
+    },
+    {
+      "action": "set_health",
+      "actor": "hero",
+      "value": 50000000,
+      "maximum": 50000000
+    },
+    {
+      "action": "wait",
+      "ms": 1500
+    },
+    {
+      "action": "set_aura",
+      "actor": "hero",
+      "label": "SETUP: Divine Shield against interruptions",
+      "spell": 642,
+      "stacks": 1
+    },
+    {
+      "action": "set_phase",
+      "actor": "hero",
+      "value": 1
+    },
+    {
+      "action": "assert",
+      "actor": "hero",
+      "label": "Vaults of Inquisition is not earned yet",
+      "metric": "has_achievement",
+      "equals": 0,
+      "within_ms": 5000,
+      "achievement": 90010
+    },
+    {
+      "action": "assert",
+      "actor": "hero",
+      "label": "Heroic: Vaults of Inquisition is not earned yet",
+      "metric": "has_achievement",
+      "equals": 0,
+      "within_ms": 5000,
+      "achievement": 90030
+    },
+    {
+      "action": "assert",
+      "actor": "hero",
+      "label": "Mythic: Vaults of Inquisition is not earned yet",
+      "metric": "has_achievement",
+      "equals": 0,
+      "within_ms": 5000,
+      "achievement": 90050
+    },
+    {
+      "action": "assert",
+      "actor": "hero",
+      "label": "The chest is in sight",
+      "metric": "nearby_gameobject_at_client",
+      "equals": 1,
+      "within_ms": 5000,
+      "entry": 9360001
+    },
+    {
+      "action": "cast",
+      "actor": "hero",
+      "label": "Open the chest",
+      "spell": 3365,
+      "target_gameobject": 9360001
+    },
+    {
+      "action": "assert",
+      "actor": "hero",
+      "label": "The chest opens",
+      "metric": "loot_count",
+      "equals": 1,
+      "within_ms": 15000
+    },
+    {
+      "action": "loot_slot",
+      "actor": "hero",
+      "item": 559363
+    },
+    {
+      "action": "close_loot",
+      "actor": "hero"
+    },
+    {
+      "action": "assert",
+      "actor": "hero",
+      "label": "Darkandle Spare Epaulettes looted",
+      "metric": "item_count",
+      "equals": 1,
+      "within_ms": 5000,
+      "item": 559363
+    },
+    {
+      "action": "assert",
+      "actor": "hero",
+      "label": "What's This Mineral? is earned",
+      "metric": "has_achievement",
+      "equals": 1,
+      "within_ms": 5000,
+      "achievement": 90008
+    },
+    {
+      "action": "assert",
+      "actor": "hero",
+      "label": "Vaults of Inquisition is earned",
+      "metric": "has_achievement",
+      "equals": 1,
+      "within_ms": 5000,
+      "achievement": 90010
+    },
+    {
+      "action": "assert",
+      "actor": "hero",
+      "label": "Heroic: Vaults of Inquisition is earned",
+      "metric": "has_achievement",
+      "equals": 1,
+      "within_ms": 5000,
+      "achievement": 90030
+    },
+    {
+      "action": "assert",
+      "actor": "hero",
+      "label": "Mythic: Vaults of Inquisition is earned",
+      "metric": "has_achievement",
+      "equals": 1,
+      "within_ms": 5000,
+      "achievement": 90050
+    },
+    {
+      "action": "assert",
+      "actor": "hero",
+      "label": "Void Rat is mailed",
+      "metric": "mail_has_item",
+      "equals": 1,
+      "within_ms": 5000,
+      "item": 559366
+    },
+    {
+      "action": "assert",
+      "actor": "hero",
+      "label": "Mutant Void Rat is mailed",
+      "metric": "mail_has_item",
+      "equals": 1,
+      "within_ms": 5000,
+      "item": 559367
+    },
+    {
+      "action": "assert",
+      "actor": "hero",
+      "label": "Void Lab Rat is mailed",
+      "metric": "mail_has_item",
+      "equals": 1,
+      "within_ms": 5000,
+      "item": 559368
+    },
+    {
+      "action": "assert",
+      "actor": "hero",
+      "label": "Three mounts were mailed, one each",
+      "metric": "mail_item_count",
+      "equals": 3,
+      "within_ms": 5000
+    }
+  ]
+}

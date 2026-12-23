@@ -9,9 +9,13 @@
     "dungeon and mails each named mount once. Every mount item teaches its mount. The Heroic and Mythic",
     "achievements only count inside their dungeon (Achievement.dbc map), so the player is there. The fixture",
     "completes the kill achievements and adds the shoulders: the kills and the chests with the shoulders have",
-    "their own scenarios."
+    "their own scenarios. CoA.UnlockAllVanity is off for the case: with it on, every character is taught all",
+    "collection mounts after login."
   ],
   "timeout_ms": 240000,
+  "vanity_ownership": {
+    "unlock_all": false
+  },
   "location": {
     "map": 1,
     "x": 1583.18,
@@ -607,6 +611,24 @@
       "equals": 1,
       "within_ms": 5000,
       "item": 559371
+    },
+    {
+      "action": "teleport",
+      "label": "Leave the dungeon to use the mounts",
+      "actor": "hero",
+      "map": 1,
+      "x": 1583.18,
+      "y": -4417.3,
+      "z": 8.35,
+      "ignore_access": true
+    },
+    {
+      "action": "assert",
+      "label": "SETUP: outside",
+      "actor": "hero",
+      "metric": "map_id",
+      "equals": 1,
+      "within_ms": 15000
     },
     {
       "action": "assert",
