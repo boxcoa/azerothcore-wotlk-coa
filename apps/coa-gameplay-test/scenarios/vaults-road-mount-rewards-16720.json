@@ -6,8 +6,10 @@
     "90050 and 90060, and nothing delivered it. Each needs seven kill achievements of its difficulty plus the",
     "hidden shoulders (item 559363 for Vaults, 559364 for Road), which all three difficulties share. With the",
     "kill achievements alone nothing is mailed. Obtaining the shoulders completes the three achievements of that",
-    "dungeon and mails each named mount once. Every mount item teaches its mount. The fixture completes the kill",
-    "achievements and adds the shoulders: the kills and the chests with the shoulders have their own scenarios."
+    "dungeon and mails each named mount once. Every mount item teaches its mount. The Heroic and Mythic",
+    "achievements only count inside their dungeon (Achievement.dbc map), so the player is there. The fixture",
+    "completes the kill achievements and adds the shoulders: the kills and the chests with the shoulders have",
+    "their own scenarios."
   ],
   "timeout_ms": 240000,
   "location": {
@@ -37,6 +39,37 @@
       "skill": 762,
       "value": 75,
       "maximum": 75
+    },
+    {
+      "action": "teleport",
+      "label": "Vaults: enter the dungeon",
+      "actor": "hero",
+      "map": 936,
+      "x": -6525.54,
+      "y": -5883.16,
+      "z": 165.08,
+      "ignore_access": true
+    },
+    {
+      "action": "assert",
+      "label": "SETUP: inside Vaults",
+      "actor": "hero",
+      "metric": "map_id",
+      "equals": 936,
+      "within_ms": 15000
+    },
+    {
+      "action": "set_health",
+      "actor": "hero",
+      "value": 50000000,
+      "maximum": 50000000
+    },
+    {
+      "action": "set_aura",
+      "label": "SETUP: Divine Shield against the creatures nearby",
+      "actor": "hero",
+      "spell": 642,
+      "stacks": 1
     },
     {
       "action": "complete_achievement",
@@ -290,6 +323,37 @@
       "equals": 1,
       "within_ms": 5000,
       "item": 559368
+    },
+    {
+      "action": "teleport",
+      "label": "Road: enter the dungeon",
+      "actor": "hero",
+      "map": 937,
+      "x": 163.67,
+      "y": 80.48,
+      "z": 229.55,
+      "ignore_access": true
+    },
+    {
+      "action": "assert",
+      "label": "SETUP: inside Road",
+      "actor": "hero",
+      "metric": "map_id",
+      "equals": 937,
+      "within_ms": 15000
+    },
+    {
+      "action": "set_health",
+      "actor": "hero",
+      "value": 50000000,
+      "maximum": 50000000
+    },
+    {
+      "action": "set_aura",
+      "label": "SETUP: Divine Shield against the creatures nearby",
+      "actor": "hero",
+      "spell": 642,
+      "stacks": 1
     },
     {
       "action": "complete_achievement",
