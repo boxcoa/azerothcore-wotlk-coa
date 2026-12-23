@@ -6,8 +6,9 @@
     "90011 to 90020, 90031 to 90040 and 90051 to 90060, by playing: each boss is killed, each kill count is run",
     "to the amount in Achievement_Criteria.dbc (142, 230, 75 and 5) and is not earned one kill before it, and the",
     "hidden shoulders come from the chest. A Mythic kill counts for Heroic and Normal too. The three bosses earn",
-    "the Road Cleared achievements, and everything together mails the three mounts. Vol'zeen is woken with his",
-    "three urns; four more of him are summoned to stand in for four more runs."
+    "the Road Cleared achievements, and everything together mails the three mounts. Muzah is the dungeon's own",
+    "spawn. The dungeon's own Vol'zeen is woken with his three urns; four more of him are summoned to stand in",
+    "for four more runs."
   ],
   "timeout_ms": 600000,
   "vanity_ownership": {
@@ -76,41 +77,6 @@
       "metric": "map_difficulty",
       "equals": 2,
       "within_ms": 5000
-    },
-    {
-      "action": "attack_nearby",
-      "actor": "hero",
-      "label": "Kill Muzah, the Shadow Hunter",
-      "entry": 162711,
-      "radius": 40,
-      "kill": true
-    },
-    {
-      "action": "assert",
-      "actor": "hero",
-      "label": "Muzah, the Shadow Hunter is earned",
-      "metric": "has_achievement",
-      "equals": 1,
-      "within_ms": 5000,
-      "achievement": 90011
-    },
-    {
-      "action": "assert",
-      "actor": "hero",
-      "label": "Heroic: Muzah, the Shadow Hunter is earned",
-      "metric": "has_achievement",
-      "equals": 1,
-      "within_ms": 5000,
-      "achievement": 90031
-    },
-    {
-      "action": "assert",
-      "actor": "hero",
-      "label": "Mythic: Muzah, the Shadow Hunter is earned",
-      "metric": "has_achievement",
-      "equals": 1,
-      "within_ms": 5000,
-      "achievement": 90051
     },
     {
       "action": "summon",
@@ -4546,6 +4512,102 @@
     {
       "action": "assert",
       "actor": "hero",
+      "label": "Road Cleared is not earned yet",
+      "metric": "has_achievement",
+      "equals": 0,
+      "within_ms": 5000,
+      "achievement": 90019
+    },
+    {
+      "action": "assert",
+      "actor": "hero",
+      "label": "Heroic: Road Cleared is not earned yet",
+      "metric": "has_achievement",
+      "equals": 0,
+      "within_ms": 5000,
+      "achievement": 90039
+    },
+    {
+      "action": "assert",
+      "actor": "hero",
+      "label": "Mythic: Road Cleared is not earned yet",
+      "metric": "has_achievement",
+      "equals": 0,
+      "within_ms": 5000,
+      "achievement": 90059
+    },
+    {
+      "action": "teleport",
+      "actor": "hero",
+      "label": "Muzah",
+      "map": 937,
+      "x": 100.9,
+      "y": -123.9,
+      "z": 224.976,
+      "ignore_access": true
+    },
+    {
+      "action": "assert",
+      "actor": "hero",
+      "label": "SETUP: inside",
+      "metric": "map_id",
+      "equals": 937,
+      "within_ms": 15000
+    },
+    {
+      "action": "set_health",
+      "actor": "hero",
+      "value": 50000000,
+      "maximum": 50000000
+    },
+    {
+      "action": "set_phase",
+      "actor": "hero",
+      "label": "SETUP: see the dungeon's own spawns",
+      "value": 1
+    },
+    {
+      "action": "wait",
+      "ms": 1500
+    },
+    {
+      "action": "attack_nearby",
+      "actor": "hero",
+      "label": "Kill Muzah, the Shadow Hunter",
+      "entry": 162711,
+      "radius": 40,
+      "kill": true
+    },
+    {
+      "action": "assert",
+      "actor": "hero",
+      "label": "Muzah, the Shadow Hunter is earned",
+      "metric": "has_achievement",
+      "equals": 1,
+      "within_ms": 5000,
+      "achievement": 90011
+    },
+    {
+      "action": "assert",
+      "actor": "hero",
+      "label": "Heroic: Muzah, the Shadow Hunter is earned",
+      "metric": "has_achievement",
+      "equals": 1,
+      "within_ms": 5000,
+      "achievement": 90031
+    },
+    {
+      "action": "assert",
+      "actor": "hero",
+      "label": "Mythic: Muzah, the Shadow Hunter is earned",
+      "metric": "has_achievement",
+      "equals": 1,
+      "within_ms": 5000,
+      "achievement": 90051
+    },
+    {
+      "action": "assert",
+      "actor": "hero",
       "label": "Road Cleared is earned",
       "metric": "has_achievement",
       "equals": 1,
@@ -4593,6 +4655,12 @@
       "actor": "hero",
       "value": 50000000,
       "maximum": 50000000
+    },
+    {
+      "action": "set_phase",
+      "actor": "hero",
+      "label": "SETUP: see the dungeon's own spawns",
+      "value": 1
     },
     {
       "action": "wait",
@@ -4655,6 +4723,12 @@
       "maximum": 50000000
     },
     {
+      "action": "set_phase",
+      "actor": "hero",
+      "label": "SETUP: see the dungeon's own spawns",
+      "value": 1
+    },
+    {
       "action": "wait",
       "ms": 1500
     },
@@ -4692,6 +4766,12 @@
       "actor": "hero",
       "value": 50000000,
       "maximum": 50000000
+    },
+    {
+      "action": "set_phase",
+      "actor": "hero",
+      "label": "SETUP: see the dungeon's own spawns",
+      "value": 1
     },
     {
       "action": "wait",
@@ -4733,6 +4813,12 @@
       "maximum": 50000000
     },
     {
+      "action": "set_phase",
+      "actor": "hero",
+      "label": "SETUP: see the dungeon's own spawns",
+      "value": 1
+    },
+    {
       "action": "wait",
       "ms": 1500
     },
@@ -4770,6 +4856,12 @@
       "actor": "hero",
       "value": 50000000,
       "maximum": 50000000
+    },
+    {
+      "action": "set_phase",
+      "actor": "hero",
+      "label": "SETUP: see the dungeon's own spawns",
+      "value": 1
     },
     {
       "action": "wait",
@@ -4921,6 +5013,12 @@
       "maximum": 50000000
     },
     {
+      "action": "set_phase",
+      "actor": "hero",
+      "label": "SETUP: see the dungeon's own spawns",
+      "value": 1
+    },
+    {
       "action": "wait",
       "ms": 1500
     },
@@ -4930,11 +5028,6 @@
       "label": "SETUP: Divine Shield against interruptions",
       "spell": 642,
       "stacks": 1
-    },
-    {
-      "action": "set_phase",
-      "actor": "hero",
-      "value": 1
     },
     {
       "action": "assert",
@@ -4962,6 +5055,12 @@
       "equals": 0,
       "within_ms": 5000,
       "achievement": 90060
+    },
+    {
+      "action": "snapshot",
+      "actor": "hero",
+      "metric": "mail_item_count",
+      "save_as": "mail_before"
     },
     {
       "action": "assert",
@@ -5074,7 +5173,8 @@
       "label": "Three mounts were mailed, one each",
       "metric": "mail_item_count",
       "equals": 3,
-      "within_ms": 5000
+      "within_ms": 5000,
+      "relative_to": "mail_before"
     }
   ]
 }

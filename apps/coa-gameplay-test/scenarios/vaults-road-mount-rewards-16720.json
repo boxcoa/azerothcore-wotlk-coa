@@ -260,6 +260,12 @@
       "item": 559368
     },
     {
+      "action": "snapshot",
+      "actor": "hero",
+      "metric": "mail_item_count",
+      "save_as": "mail_before"
+    },
+    {
       "action": "add_item",
       "label": "Vaults: obtain the hidden shoulders",
       "actor": "hero",
@@ -816,7 +822,8 @@
       "actor": "hero",
       "metric": "mail_item_count",
       "equals": 6,
-      "within_ms": 5000
+      "within_ms": 5000,
+      "relative_to": "mail_before"
     }
   ]
 }

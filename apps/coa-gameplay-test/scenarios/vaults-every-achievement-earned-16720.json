@@ -3425,6 +3425,12 @@
       "maximum": 50000000
     },
     {
+      "action": "set_phase",
+      "actor": "hero",
+      "label": "SETUP: see the dungeon's own spawns",
+      "value": 1
+    },
+    {
       "action": "wait",
       "ms": 1500
     },
@@ -3517,6 +3523,12 @@
       "actor": "hero",
       "value": 50000000,
       "maximum": 50000000
+    },
+    {
+      "action": "set_phase",
+      "actor": "hero",
+      "label": "SETUP: see the dungeon's own spawns",
+      "value": 1
     },
     {
       "action": "wait",
@@ -3613,6 +3625,12 @@
       "maximum": 50000000
     },
     {
+      "action": "set_phase",
+      "actor": "hero",
+      "label": "SETUP: see the dungeon's own spawns",
+      "value": 1
+    },
+    {
       "action": "wait",
       "ms": 1500
     },
@@ -3622,11 +3640,6 @@
       "label": "SETUP: Divine Shield against interruptions",
       "spell": 642,
       "stacks": 1
-    },
-    {
-      "action": "set_phase",
-      "actor": "hero",
-      "value": 1
     },
     {
       "action": "assert",
@@ -3654,6 +3667,12 @@
       "equals": 0,
       "within_ms": 5000,
       "achievement": 90050
+    },
+    {
+      "action": "snapshot",
+      "actor": "hero",
+      "metric": "mail_item_count",
+      "save_as": "mail_before"
     },
     {
       "action": "assert",
@@ -3766,7 +3785,8 @@
       "label": "Three mounts were mailed, one each",
       "metric": "mail_item_count",
       "equals": 3,
-      "within_ms": 5000
+      "within_ms": 5000,
+      "relative_to": "mail_before"
     }
   ]
 }
