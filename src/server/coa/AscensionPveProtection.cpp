@@ -113,7 +113,8 @@ bool HostileSpellBlocked(Spell const* spell)
     Unit* caster = spell->GetCaster();
     Unit* target = spell->m_targets.GetUnitTarget();
     return target && target != caster && !spell->GetSpellInfo()->HasEffect(SPELL_EFFECT_DUEL)
-        && !caster->IsFriendlyTo(target) && PvPBlocked(caster, target);
+        && !AscensionAssistTarget::IsHarmlessToy(spell->GetSpellInfo()) && !caster->IsFriendlyTo(target)
+        && PvPBlocked(caster, target);
 }
 
 void SyncTerritoryPvP(Player* player)

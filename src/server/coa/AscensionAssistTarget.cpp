@@ -10,6 +10,8 @@
 
 namespace
 {
+constexpr uint32 SPELL_SNOWFLAKES = 44755;
+
 constexpr uint32 AllyTargetMask = TARGET_FLAG_UNIT_ALLY | TARGET_FLAG_UNIT_RAID | TARGET_FLAG_UNIT_PARTY
     | TARGET_FLAG_CORPSE_ALLY;
 
@@ -23,11 +25,16 @@ Unit* ExplicitTarget(Spell const* spell)
 }
 }
 
+bool AscensionAssistTarget::IsHarmlessToy(SpellInfo const* spellInfo)
+{
+    return spellInfo->Id == SPELL_SNOWFLAKES;
+}
+
 Unit* AscensionAssistTarget::Of(Spell const* spell)
 {
     SpellInfo const* spellInfo = spell->GetSpellInfo();
     Unit* target = ExplicitTarget(spell);
-    if (!target || spellInfo->HasEffect(SPELL_EFFECT_DUEL))
+    if (!target || spellInfo->HasEffect(SPELL_EFFECT_DUEL) || IsHarmlessToy(spellInfo))
         return nullptr;
 
     bool const helpful = spellInfo->IsPositive() || spellInfo->HasEffect(SPELL_EFFECT_DISPEL);
