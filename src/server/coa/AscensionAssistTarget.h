@@ -6,12 +6,10 @@
 #include "SharedDefines.h"
 
 class Spell;
-class SpellInfo;
 class Unit;
 
 namespace AscensionAssistTarget
 {
-bool IsHarmlessToy(SpellInfo const* spellInfo);
 Unit* Of(Spell const* spell);
 void Refuse(Spell const* spell, SpellCastResult& result, char const* message);
 }

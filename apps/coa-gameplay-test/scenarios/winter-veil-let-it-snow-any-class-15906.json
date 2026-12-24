@@ -7,8 +7,8 @@
     "criteria data also asked for a stock class per race (an Orc Death Knight, a Human Warrior and so on), which a",
     "player of a CoA class can never be. Seven targets, each of a different race and a CoA class, must each count for",
     "their own race; Human, which nobody hit, must not. The first target takes the item and the others its spell",
-    "44755, whose 30 second cooldown from the item is reset between throws. Nobody is in PvE Mode here;",
-    "winter-veil-let-it-snow-pve-mode-15906 covers that."
+    "44755, whose 30 second cooldown from the item is reset between throws. PvE Mode (9931032) refuses a throw at the",
+    "other faction, so nobody is in it."
   ],
   "timeout_ms": 90000,
   "location": {
